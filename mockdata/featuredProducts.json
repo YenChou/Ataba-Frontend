@@ -5,7 +5,7 @@
     "nameCn": "12位桌上型計算機",
     "description": "A full range of designs — from gift-style models to professional functions.Colorful and compact, easy to integrate into your product line.",
     "icon": "🖩",
-    "image": "https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=800&q=80",
+    "image": "/Feature_Product/Handy Calculaor-KC-228AP BLUE.png",
     "gradient": "from-gray-100 to-gray-200",
     "link": "/products/desktop-calculator"
   },
@@ -15,7 +15,7 @@
     "nameCn": "便攜式口袋計算機",
     "description": "Large displays and practical layouts — ideal for office, retail, and accounting use.Available in a wide range of sizes and functions.",
     "icon": "📱",
-    "image": "https://images.unsplash.com/photo-1611125832047-1d7ad1e8e48f?w=800&q=80",
+    "image": "/Feature_Product/Desktop Calculator-KT-350C.png",
     "gradient": "from-blue-50 to-blue-100",
     "link": "/products/handy-calculator"
   },
@@ -25,7 +25,7 @@
     "nameCn": "科學計算機",
     "description": "From basic to advanced functions for education, engineering, and technical fields — with up to 552 operations.Unique models designed to help your brand stand out in the market.",
     "icon": "🔬",
-    "image": "https://images.unsplash.com/photo-1611078489935-0cb964de46d6?w=800&q=80",
+    "image": "/Feature_Product/Scientific Calculator-DS-991MS.png",
     "gradient": "from-purple-50 to-purple-100",
     "link": "/products/scientific-calculator"
   }

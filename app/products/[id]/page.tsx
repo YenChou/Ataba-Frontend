@@ -24,7 +24,7 @@ export default function ProductDetailPage() {
         <p className="text-gray-600 mb-8">The product you are looking for does not exist.</p>
         <Link
           href="/products"
-          className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors"
+          className="inline-block bg-[#a42c30] text-white px-6 py-3 rounded-lg hover:bg-[#8a2528] transition-colors"
         >
           Back to Products
         </Link>
@@ -43,11 +43,11 @@ export default function ProductDetailPage() {
       <section className="bg-gray-50 border-b border-gray-200">
         <div className="container mx-auto px-4 py-4">
           <nav className="flex items-center gap-2 text-sm text-gray-600">
-            <Link href="/" className="hover:text-blue-600 transition-colors">
+            <Link href="/" className="hover:text-[#a42c30] transition-colors">
               Home
             </Link>
             <span>/</span>
-            <Link href="/products" className="hover:text-blue-600 transition-colors">
+            <Link href="/products" className="hover:text-[#a42c30] transition-colors">
               Products
             </Link>
             <span>/</span>
@@ -82,7 +82,7 @@ export default function ProductDetailPage() {
 
                 {/* Type Badge */}
                 {product.type_name && (
-                  <div className="absolute top-4 right-4 bg-blue-600 text-white text-sm font-semibold px-4 py-2 rounded-full shadow-md">
+                  <div className="absolute top-4 right-4 bg-[#a42c30] text-white text-sm font-semibold px-4 py-2 rounded-full shadow-md">
                     {product.type_name}
                   </div>
                 )}
@@ -144,13 +144,13 @@ export default function ProductDetailPage() {
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
                 href="/contact"
-                className="flex-1 bg-blue-600 text-white text-center px-8 py-4 rounded-lg hover:bg-blue-700 transition-colors font-semibold shadow-md hover:shadow-lg"
+                className="flex-1 bg-[#a42c30] text-white text-center px-8 py-4 rounded-lg hover:bg-[#8a2528] transition-colors font-semibold shadow-md hover:shadow-lg"
               >
                 Request a Quote
               </Link>
               <Link
                 href="/products"
-                className="flex-1 bg-white text-blue-600 text-center px-8 py-4 rounded-lg border-2 border-blue-600 hover:bg-blue-50 transition-colors font-semibold shadow-sm"
+                className="flex-1 bg-white text-[#a42c30] text-center px-8 py-4 rounded-lg border-2 border-[#a42c30] hover:bg-red-50 transition-colors font-semibold shadow-sm"
               >
                 View All Products
               </Link>
@@ -194,7 +194,7 @@ export default function ProductDetailPage() {
 
                   {/* Product Info */}
                   <div className="p-5">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors line-clamp-1">
+                    <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-[#a42c30] transition-colors line-clamp-1">
                       {relatedProduct.product_name}
                     </h3>
                     <p className="text-sm text-gray-600 line-clamp-2">

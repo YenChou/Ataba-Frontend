@@ -23,11 +23,11 @@ export default function NewsDetailContent({ news }: { news: News }) {
       <div className="bg-gray-50 border-b border-gray-200">
         <div className="container mx-auto px-4 py-4">
           <nav className="flex items-center gap-2 text-sm">
-            <Link href="/" className="text-gray-500 hover:text-blue-600 transition-colors">
+            <Link href="/" className="text-gray-500 hover:text-[#a42c30] transition-colors">
               Home
             </Link>
             <span className="text-gray-400">/</span>
-            <Link href="/news" className="text-gray-500 hover:text-blue-600 transition-colors">
+            <Link href="/news" className="text-gray-500 hover:text-[#a42c30] transition-colors">
               News
             </Link>
             <span className="text-gray-400">/</span>
@@ -85,7 +85,7 @@ export default function NewsDetailContent({ news }: { news: News }) {
 
           {/* Summary */}
           {news.summary && (
-            <div className="bg-blue-50 border-l-4 border-blue-600 p-6 mb-8 rounded-r-lg">
+            <div className="bg-red-50 border-l-4 border-[#a42c30] p-6 mb-8 rounded-r-lg">
               <p className="text-lg text-gray-700 leading-relaxed italic">
                 {news.summary}
               </p>
@@ -104,7 +104,7 @@ export default function NewsDetailContent({ news }: { news: News }) {
           <div className="mt-12 pt-8 border-t border-gray-200">
             <Link
               href="/news"
-              className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-medium transition-colors group"
+              className="inline-flex items-center gap-2 text-[#a42c30] hover:text-[#8a2528] font-medium transition-colors group"
             >
               <svg className="w-5 h-5 group-hover:-translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />

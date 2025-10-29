@@ -75,6 +75,9 @@ export default function Footer() {
               © {currentYear} Ataba Company. All rights reserved.
             </div>
             <div className="flex space-x-6 mt-4 md:mt-0">
+              <div className="text-gray-400 text-sm">
+                Suites 1501-2. 15/F.. Chinachem Johnston Plaza, 178-186 Johnston Road, Wanchai, Hong Kong
+              </div>
               {/*<Link*/}
               {/*  href="/contact"*/}
               {/*  className="text-gray-400 hover:text-white transition-colors text-sm"*/}

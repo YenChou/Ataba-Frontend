@@ -50,7 +50,7 @@ export default function NewsPage() {
             onClick={() => handleTypeFilter(null)}
             className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
               selectedType === null
-                ? 'bg-blue-600 text-white shadow-md'
+                ? 'bg-[#a42c30] text-white shadow-md'
                 : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
             }`}
           >
@@ -62,7 +62,7 @@ export default function NewsPage() {
               onClick={() => handleTypeFilter(type.id)}
               className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
                 selectedType === type.id
-                  ? 'bg-blue-600 text-white shadow-md'
+                  ? 'bg-[#a42c30] text-white shadow-md'
                   : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
               }`}
             >
@@ -131,7 +131,7 @@ function NewsCard({ news }: { news: News }) {
         </div>
 
         {/* Title */}
-        <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors">
+        <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-[#a42c30] transition-colors">
           <Link href={`/news/${news.id}`} className="hover:underline">
             {news.subject}
           </Link>
@@ -147,7 +147,7 @@ function NewsCard({ news }: { news: News }) {
         {/* Read More Link */}
         <Link
           href={`/news/${news.id}`}
-          className="text-blue-600 hover:text-blue-700 font-medium text-sm inline-flex items-center gap-1 group"
+          className="text-[#a42c30] hover:text-[#8a2528] font-medium text-sm inline-flex items-center gap-1 group"
         >
           Read More
           <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">

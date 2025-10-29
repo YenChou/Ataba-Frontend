@@ -13,13 +13,13 @@ export default function CTASection() {
         <div className="space-x-4">
           <Link
             href="/about"
-            className="inline-block bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium"
+            className="inline-block bg-[#a42c30] text-white px-6 py-3 rounded-md hover:bg-[#8a2528] transition-colors font-medium"
           >
             ATABA capacity
           </Link>
           <Link
             href="/contact"
-            className="inline-block bg-white text-blue-600 px-6 py-3 rounded-md border border-blue-600 hover:bg-gray-50 transition-colors font-medium"
+            className="inline-block bg-white text-[#a42c30] px-6 py-3 rounded-md border border-[#a42c30] hover:bg-gray-50 transition-colors font-medium"
           >
             Contact Us
           </Link>

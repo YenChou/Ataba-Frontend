@@ -45,7 +45,7 @@ function ProductsContent() {
       <PageBanner
         title="Our Products"
         subtitle="Discover our comprehensive range of calculators designed for every need - from everyday calculations to advanced scientific and business applications."
-        image="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=1920&q=80"
+        image="/Banner/product_page_banner.jpg"
       />
 
       {/* Part 2: Product Listing Section */}
@@ -56,7 +56,7 @@ function ProductsContent() {
             onClick={() => handleTypeFilter(null)}
             className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
               selectedType === null
-                ? 'bg-blue-600 text-white shadow-md'
+                ? 'bg-[#a42c30] text-white shadow-md'
                 : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
             }`}
           >
@@ -71,7 +71,7 @@ function ProductsContent() {
                 onClick={() => handleTypeFilter(type.id)}
                 className={`px-6 py-2 rounded-full font-medium transition-all duration-300 ${
                   selectedType === type.id
-                    ? 'bg-blue-600 text-white shadow-md'
+                    ? 'bg-[#a42c30] text-white shadow-md'
                     : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                 }`}
               >
@@ -86,7 +86,7 @@ function ProductsContent() {
             Showing <span className="font-semibold text-gray-900">{filteredProducts.length}</span> product{filteredProducts.length !== 1 ? 's' : ''}
             {selectedType && (
               <span className="ml-1">
-                in <span className="font-semibold text-blue-600">
+                in <span className="font-semibold text-[#a42c30]">
                   {productTypes.find(t => t.id === selectedType)?.name}
                 </span>
               </span>
@@ -123,7 +123,7 @@ function ProductsContent() {
             {selectedType && (
               <button
                 onClick={() => handleTypeFilter(null)}
-                className="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors"
+                className="inline-flex items-center px-6 py-3 bg-[#a42c30] text-white font-medium rounded-lg hover:bg-[#8a2528] transition-colors"
               >
                 View All Products
               </button>

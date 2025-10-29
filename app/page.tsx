@@ -77,7 +77,7 @@ export default function Home() {
                 <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-4">
                   {slide.title}
                 </h1>
-                <h2 className="text-xl md:text-2xl lg:text-3xl font-semibold text-blue-300 mb-6">
+                <h2 className="text-xl md:text-2xl lg:text-3xl font-semibold text-red-300 mb-6">
                   {slide.subtitle}
                 </h2>
                 <p className="text-base md:text-lg lg:text-xl opacity-90 mb-8">
@@ -121,13 +121,13 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
               href="/products"
-              className="inline-block bg-blue-600 text-white px-8 py-4 rounded-lg hover:bg-blue-700 transition-all duration-300 font-semibold text-lg shadow-md hover:shadow-lg w-full sm:w-auto text-center"
+              className="inline-block bg-[#a42c30] text-white px-8 py-4 rounded-lg hover:bg-[#8a2528] transition-all duration-300 font-semibold text-lg shadow-md hover:shadow-lg w-full sm:w-auto text-center"
             >
               Explore our products
             </Link>
             <Link
               href="/about"
-              className="inline-block bg-white text-blue-600 px-8 py-4 rounded-lg border-2 border-blue-600 hover:bg-blue-50 transition-all duration-300 font-semibold text-lg shadow-sm hover:shadow-md w-full sm:w-auto text-center"
+              className="inline-block bg-white text-[#a42c30] px-8 py-4 rounded-lg border-2 border-[#a42c30] hover:bg-red-50 transition-all duration-300 font-semibold text-lg shadow-sm hover:shadow-md w-full sm:w-auto text-center"
             >
               Learn more About Ataba
             </Link>
@@ -138,7 +138,7 @@ export default function Home() {
         <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl p-8 md:p-12 shadow-sm">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
             <div className="text-center group">
-              <div className="text-4xl md:text-5xl font-bold text-blue-600 mb-3 group-hover:scale-110 transition-transform duration-300">
+              <div className="text-4xl md:text-5xl font-bold text-[#a42c30] mb-3 group-hover:scale-110 transition-transform duration-300">
                 30+
               </div>
               <div className="text-sm md:text-base text-gray-600 font-medium">
@@ -146,7 +146,7 @@ export default function Home() {
               </div>
             </div>
             <div className="text-center group">
-              <div className="text-4xl md:text-5xl font-bold text-blue-600 mb-3 group-hover:scale-110 transition-transform duration-300">
+              <div className="text-4xl md:text-5xl font-bold text-[#a42c30] mb-3 group-hover:scale-110 transition-transform duration-300">
                 100+
               </div>
               <div className="text-sm md:text-base text-gray-600 font-medium">
@@ -154,7 +154,7 @@ export default function Home() {
               </div>
             </div>
             <div className="text-center group">
-              <div className="text-4xl md:text-5xl font-bold text-blue-600 mb-3 group-hover:scale-110 transition-transform duration-300">
+              <div className="text-4xl md:text-5xl font-bold text-[#a42c30] mb-3 group-hover:scale-110 transition-transform duration-300">
                 50+
               </div>
               <div className="text-sm md:text-base text-gray-600 font-medium">
@@ -162,7 +162,7 @@ export default function Home() {
               </div>
             </div>
             <div className="text-center group">
-              <div className="text-4xl md:text-5xl font-bold text-blue-600 mb-3 group-hover:scale-110 transition-transform duration-300">
+              <div className="text-4xl md:text-5xl font-bold text-[#a42c30] mb-3 group-hover:scale-110 transition-transform duration-300">
                 ISO
               </div>
               <div className="text-sm md:text-base text-gray-600 font-medium">
@@ -343,7 +343,7 @@ function ProductCard({ product }: { product: FeaturedProduct }) {
 
       {/* Product Info */}
       <div className="p-6">
-        <h3 className="text-xl font-semibold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors">
+        <h3 className="text-xl font-semibold text-gray-900 mb-2 group-hover:text-[#a42c30] transition-colors">
           {product.name}
         </h3>
         <p className="text-gray-600 text-sm mb-4">
@@ -351,7 +351,7 @@ function ProductCard({ product }: { product: FeaturedProduct }) {
         </p>
         <Link
           href={product.link}
-          className="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium text-sm"
+          className="inline-flex items-center text-[#a42c30] hover:text-[#8a2528] font-medium text-sm"
         >
           Learn More
           <span className="ml-1">→</span>

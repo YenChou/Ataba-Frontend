@@ -123,7 +123,7 @@ export default function ContactUs() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-colors"
                   placeholder="Your name"
                 />
               </div>
@@ -140,7 +140,7 @@ export default function ContactUs() {
                   value={formData.company}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-colors"
                   placeholder="Company name"
                 />
               </div>
@@ -157,7 +157,7 @@ export default function ContactUs() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className={`w-full px-4 py-3 border rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors ${
+                  className={`w-full px-4 py-3 border rounded-md focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-colors ${
                     emailError ? 'border-red-500' : 'border-gray-300'
                   }`}
                   placeholder="your.email@example.com"
@@ -200,7 +200,7 @@ export default function ContactUs() {
                 value={formData.subject}
                 onChange={handleChange}
                 required
-                className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors"
+                className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-colors"
                 placeholder="How can we help you?"
               />
             </div>
@@ -217,7 +217,7 @@ export default function ContactUs() {
                 onChange={handleChange}
                 required
                 rows={6}
-                className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors resize-vertical"
+                className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-red-500 focus:border-red-500 transition-colors resize-vertical"
                 placeholder="Please provide details about your inquiry..."
               />
             </div>
@@ -230,7 +230,7 @@ export default function ContactUs() {
                 className={`inline-block px-8 py-4 rounded-md font-semibold text-lg transition-all duration-300 ${
                   isSubmitting
                     ? 'bg-gray-400 cursor-not-allowed'
-                    : 'bg-blue-600 hover:bg-blue-700 shadow-md hover:shadow-lg'
+                    : 'bg-[#a42c30] hover:bg-[#8a2528] shadow-md hover:shadow-lg'
                 } text-white`}
               >
                 {isSubmitting ? 'Sending...' : 'Send Message'}
@@ -250,29 +250,29 @@ export default function ContactUs() {
               </h3>
               <div className="max-w-md mx-auto space-y-4">
                 <div className="flex items-center justify-center gap-3 text-gray-700">
-                  <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-5 h-5 text-[#a42c30]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                   </svg>
                   <span className="font-semibold text-lg">YiChen Lin</span>
                 </div>
                 <div className="flex items-center justify-center gap-3 text-gray-600">
-                  <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-5 h-5 text-[#a42c30]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
                   <div>
                     <span className="text-sm text-gray-500">Tel / WeChat:</span>
-                    <a href="tel:+8613929229480" className="ml-2 hover:text-blue-600 transition-colors">
+                    <a href="tel:+8613929229480" className="ml-2 hover:text-[#a42c30] transition-colors">
                       +86 139 2922 9480
                     </a>
                   </div>
                 </div>
                 <div className="flex items-center justify-center gap-3 text-gray-600">
-                  <svg className="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-5 h-5 text-[#a42c30]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
                   <div>
                     <span className="text-sm text-gray-500">Email:</span>
-                    <a href="mailto:yichen_lin@atabahk.com" className="ml-2 hover:text-blue-600 transition-colors">
+                    <a href="mailto:yichen_lin@atabahk.com" className="ml-2 hover:text-[#a42c30] transition-colors">
                       yichen_lin@atabahk.com
                     </a>
                   </div>
@@ -296,13 +296,13 @@ export default function ContactUs() {
             <div className="space-x-4">
               <Link
                 href="/about"
-                className="inline-block bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium"
+                className="inline-block bg-[#a42c30] text-white px-6 py-3 rounded-md hover:bg-[#8a2528] transition-colors font-medium"
               >
                 ATABA capacity
               </Link>
               <Link
                 href="/contact"
-                className="inline-block bg-white text-blue-600 px-6 py-3 rounded-md border border-blue-600 hover:bg-gray-50 transition-colors font-medium"
+                className="inline-block bg-white text-[#a42c30] px-6 py-3 rounded-md border border-[#a42c30] hover:bg-gray-50 transition-colors font-medium"
               >
                 Contact Us
               </Link>

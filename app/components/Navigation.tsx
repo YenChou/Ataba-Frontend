@@ -57,8 +57,8 @@ export default function Navigation({ mobile = false }: NavigationProps) {
               href={item.href}
               className={`block px-3 py-2 text-base font-medium rounded-md transition-colors ${
                 isActive(item.href)
-                  ? 'text-blue-600 bg-blue-50'
-                  : 'text-gray-700 hover:text-blue-600 hover:bg-gray-50'
+                  ? 'text-[#a42c30] bg-red-50'
+                  : 'text-gray-700 hover:text-[#a42c30] hover:bg-gray-50'
               }`}
             >
               {item.name}
@@ -71,8 +71,8 @@ export default function Navigation({ mobile = false }: NavigationProps) {
                     href={subitem.href}
                     className={`block px-3 py-2 text-sm rounded-md transition-colors ${
                       isActive(subitem.href)
-                        ? 'text-blue-600 bg-blue-50'
-                        : 'text-gray-600 hover:text-blue-600 hover:bg-gray-50'
+                        ? 'text-[#a42c30] bg-red-50'
+                        : 'text-gray-600 hover:text-[#a42c30] hover:bg-gray-50'
                     }`}
                   >
                     {subitem.name}
@@ -100,8 +100,8 @@ export default function Navigation({ mobile = false }: NavigationProps) {
                 href={item.href}
                 className={`flex items-center px-3 py-2 text-sm font-medium rounded-md transition-colors ${
                   isActive(item.href)
-                    ? 'text-blue-600'
-                    : 'text-gray-700 hover:text-blue-600'
+                    ? 'text-[#a42c30]'
+                    : 'text-gray-700 hover:text-[#a42c30]'
                 }`}
               >
                 <span>{item.name}</span>
@@ -137,8 +137,8 @@ export default function Navigation({ mobile = false }: NavigationProps) {
                       href={subitem.href}
                       className={`block px-4 py-2 text-sm transition-colors ${
                         isActive(subitem.href)
-                          ? 'text-blue-600 bg-blue-50'
-                          : 'text-gray-700 hover:text-blue-600 hover:bg-gray-50'
+                          ? 'text-[#a42c30] bg-red-50'
+                          : 'text-gray-700 hover:text-[#a42c30] hover:bg-gray-50'
                       }`}
                     >
                       {subitem.name}
@@ -152,8 +152,8 @@ export default function Navigation({ mobile = false }: NavigationProps) {
               href={item.href}
               className={`flex items-center justify-center px-3 py-2 text-sm font-medium rounded-md transition-colors h-10 ${
                 isActive(item.href)
-                  ? 'text-blue-600'
-                  : 'text-gray-700 hover:text-blue-600'
+                  ? 'text-[#a42c30]'
+                  : 'text-gray-700 hover:text-[#a42c30]'
               }`}
             >
               {item.name}

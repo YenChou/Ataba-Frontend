@@ -32,7 +32,7 @@ export default function ProductCard({ product }: ProductCardProps) {
 
         {/* Type Badge */}
         {product.type_name && (
-          <div className="absolute top-3 right-3 bg-blue-600 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
+          <div className="absolute top-3 right-3 bg-[#a42c30] text-white text-xs font-semibold px-3 py-1 rounded-full shadow-md">
             {product.type_name}
           </div>
         )}
@@ -40,7 +40,7 @@ export default function ProductCard({ product }: ProductCardProps) {
 
       {/* Product Info */}
       <div className="p-5 flex flex-col flex-grow">
-        <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors line-clamp-2">
+        <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-[#a42c30] transition-colors line-clamp-2">
           {product.product_name}
         </h3>
 
@@ -71,7 +71,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         )}
 
         {/* View Details Button */}
-        <div className="flex items-center text-blue-600 font-medium text-sm group-hover:gap-3 gap-2 transition-all">
+        <div className="flex items-center text-[#a42c30] font-medium text-sm group-hover:gap-3 gap-2 transition-all">
           View Details
           <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
