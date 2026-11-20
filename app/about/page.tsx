@@ -12,7 +12,7 @@ export default function AboutAtaba() {
       <PageBanner
         title="About Ataba"
         subtitle="Over 30 years of global experience in calculator manufacturing and OEM/ODM services."
-        image="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&q=80"
+        image="/About_Ataba/About Ataba banner.jpg"
       />
 
       {/* About Us Part */}
@@ -21,7 +21,7 @@ export default function AboutAtaba() {
           {/* Image */}
           <div className="relative h-[400px] md:h-[500px] rounded-xl overflow-hidden shadow-lg">
             <Image
-              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80"
+              src="/About_Ataba/Ataba.jpg"
               alt="Ataba Company"
               fill
               className="object-cover"
