@@ -4,6 +4,7 @@ import { validateContact } from '@/lib/contact'
 import { getDb, CONTACT_COLLECTION } from '@/lib/firestore'
 import { sendMail, MailerNotConfiguredError, type MailMessage } from '@/lib/mailer'
 import { buildNotificationEmail, buildConfirmationEmail } from '@/lib/contact-emails'
+import { verifyTurnstile } from '@/lib/turnstile'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -36,6 +37,17 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'Validation failed', fields: result.errors }, { status: 400 })
   }
   const data = result.data
+  const ip = request.headers.get('cf-connecting-ip') ?? request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()
+
+  // 0. Reject bots before storing anything or sending mail to the submitted address.
+  const human = await verifyTurnstile((body as Record<string, unknown>).turnstileToken, {
+    remoteIp: ip,
+    expectedAction: 'contact',
+  })
+  if (!human.ok) {
+    console.warn(`[contact] turnstile rejected: ${human.reason}`)
+    return NextResponse.json({ error: 'Verification failed' }, { status: 403 })
+  }
 
   // 1. Store first. Success is only reported after the submission is durably saved.
   let id: string
@@ -43,8 +55,9 @@ export async function POST(request: Request) {
     const ref = await getDb().collection(CONTACT_COLLECTION).add({
       ...data,
       createdAt: FieldValue.serverTimestamp(),
-      ip: request.headers.get('cf-connecting-ip') ?? request.headers.get('x-forwarded-for')?.split(',')[0]?.trim(),
+      ip,
       userAgent: request.headers.get('user-agent')?.slice(0, 500),
+      botCheck: human.skipped ? 'skipped' : 'passed',
     })
     id = ref.id
   } catch (err) {
