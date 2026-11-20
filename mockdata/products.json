@@ -51,7 +51,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:53:00Z",
     "updated_at": "2025-08-16T17:53:00Z",
-    "primary_image": "/Product/DS-727.png"
+    "primary_image": "/Product/ds-727.png"
   },
   {
     "id": 13,
@@ -821,7 +821,7 @@
     "primary_image": "/Product/KC-118C.png"
   },
   {
-    "id": 60,
+    "id": 173,
     "product_id": "KC-118",
     "product_name": "KC-118",
     "type_id": 1,
@@ -946,7 +946,7 @@
     "primary_image": "/Product/KC-128BT.png"
   },
   {
-    "id": 66,
+    "id": 174,
     "product_id": "KC-128TR",
     "product_name": "KC-128TR",
     "type_id": 1,

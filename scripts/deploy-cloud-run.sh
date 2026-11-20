@@ -12,7 +12,7 @@ YELLOW='\033[1;33m'
 NC='\033[0m' # No Color
 
 # Configuration (modify these values)
-PROJECT_ID="teak-sunup-476715-n9"
+PROJECT_ID="${PROJECT_ID:-your-gcp-project-id}"
 REGION="asia-east1"  # Hong Kong region
 SERVICE_NAME="ataba-frontend"
 IMAGE_NAME="gcr.io/${PROJECT_ID}/${SERVICE_NAME}"
