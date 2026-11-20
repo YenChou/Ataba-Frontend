@@ -18,6 +18,7 @@ export default function ContactUs() {
   })
 
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle')
   const [emailError, setEmailError] = useState('')
   const emailTimeoutRef = useRef<NodeJS.Timeout | null>(null)
 
@@ -65,27 +66,31 @@ export default function ContactUs() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsSubmitting(true)
+    setSubmitStatus('idle')
 
-    // TODO: Implement actual form submission logic
-    console.log('Form submitted:', formData)
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      })
+      if (!res.ok) throw new Error(`Request failed: ${res.status}`)
 
-    // Simulate API call
-    await new Promise(resolve => setTimeout(resolve, 1000))
-
-    alert('Thank you for contacting us! We will get back to you soon.')
-
-    // Reset form
-    setFormData({
-      name: '',
-      company: '',
-      email: '',
-      phone: '',
-      country: '',
-      subject: '',
-      message: ''
-    })
-
-    setIsSubmitting(false)
+      setSubmitStatus('success')
+      setFormData({
+        name: '',
+        company: '',
+        email: '',
+        phone: '',
+        country: '',
+        subject: '',
+        message: ''
+      })
+    } catch {
+      setSubmitStatus('error')
+    } finally {
+      setIsSubmitting(false)
+    }
   }
 
   return (
@@ -221,6 +226,19 @@ export default function ContactUs() {
                 placeholder="Please provide details about your inquiry..."
               />
             </div>
+
+            {/* Submit Result */}
+            {submitStatus === 'success' && (
+              <div role="status" className="mb-6 rounded-md border border-green-200 bg-green-50 px-4 py-3 text-green-800">
+                Thank you for contacting us! We have received your message and will get back to you soon.
+              </div>
+            )}
+            {submitStatus === 'error' && (
+              <div role="alert" className="mb-6 rounded-md border border-red-200 bg-red-50 px-4 py-3 text-red-800">
+                Sorry, your message could not be sent. Please try again later or email us directly at{' '}
+                <a href="mailto:yichen_lin@atabahk.com" className="font-semibold underline">yichen_lin@atabahk.com</a>.
+              </div>
+            )}
 
             {/* Submit Button */}
             <div className="text-center">
