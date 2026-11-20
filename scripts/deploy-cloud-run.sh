@@ -13,7 +13,7 @@ NC='\033[0m' # No Color
 
 # Configuration (modify these values)
 PROJECT_ID="${PROJECT_ID:-your-gcp-project-id}"
-REGION="asia-east1"  # Hong Kong region
+REGION="asia-east1"  # Taiwan region
 SERVICE_NAME="ataba-frontend"
 IMAGE_NAME="gcr.io/${PROJECT_ID}/${SERVICE_NAME}"
 
@@ -35,11 +35,25 @@ if [ "$PROJECT_ID" = "your-gcp-project-id" ]; then
     IMAGE_NAME="gcr.io/${PROJECT_ID}/${SERVICE_NAME}"
 fi
 
+RUNTIME_SA="ataba-web@${PROJECT_ID}.iam.gserviceaccount.com"
+
+# Only deploy committed code, so every revision maps to a git commit.
+# (Untracked files such as public/Product/ are still uploaded.)
+cd "$(git rev-parse --show-toplevel)"
+if ! git diff --quiet || ! git diff --cached --quiet; then
+    echo -e "${RED}Error: uncommitted changes to tracked files. Commit or stash them first.${NC}"
+    git status --short --untracked-files=no
+    exit 1
+fi
+GIT_SHA="$(git rev-parse --short HEAD)"
+IMAGE_TAG="${IMAGE_NAME}:${GIT_SHA}"
+
 echo -e "${YELLOW}Configuration:${NC}"
 echo "  Project ID: $PROJECT_ID"
 echo "  Region: $REGION"
 echo "  Service Name: $SERVICE_NAME"
-echo "  Image: $IMAGE_NAME"
+echo "  Image: $IMAGE_TAG ($(git log -1 --format=%s))"
+echo "  Runtime SA: $RUNTIME_SA"
 echo ""
 
 # Set the project
@@ -54,12 +68,14 @@ gcloud services enable containerregistry.googleapis.com
 
 # Build the container image
 echo -e "${GREEN}[3/5] Building container image...${NC}"
-gcloud builds submit --tag "$IMAGE_NAME"
+gcloud builds submit --tag "$IMAGE_TAG"
 
 # Deploy to Cloud Run
 echo -e "${GREEN}[4/5] Deploying to Cloud Run...${NC}"
 gcloud run deploy "$SERVICE_NAME" \
-  --image "$IMAGE_NAME" \
+  --image "$IMAGE_TAG" \
+  --service-account "$RUNTIME_SA" \
+  --labels "git-sha=${GIT_SHA}" \
   --platform managed \
   --region "$REGION" \
   --allow-unauthenticated \

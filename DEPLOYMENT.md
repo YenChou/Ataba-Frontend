@@ -188,6 +188,32 @@ images:
   - 'gcr.io/$PROJECT_ID/ataba-frontend'
 ```
 
+## 執行環境設定（Contact 表單）
+
+環境變數和 Secret 設定在 Cloud Run 服務上，`gcloud run deploy` 只換映像檔，會沿用既有設定，所以每次部署不用重新帶入。
+
+| 變數 | 來源 | 用途 |
+|---|---|---|
+| `GCP_PROJECT_ID` | env | Firestore 專案 |
+| `TURNSTILE_SITE_KEY` | env | Cloudflare Turnstile Site Key（公開） |
+| `TURNSTILE_SECRET_KEY` | Secret `turnstile-secret-key` | Turnstile 伺服器端驗證 |
+| `MAIL_FROM` | env | 寄件信箱（`noreply@atabahk.com`） |
+| `MAIL_NOTIFY_TO` | env | 表單通知收件人 |
+| `M365_TENANT_ID` / `M365_CLIENT_ID` | env | Entra App 註冊 |
+| `M365_CLIENT_SECRET` | Secret `m365-client-secret` | Entra App 用戶端密碼 |
+
+- 執行身分：服務帳號 `ataba-web@<PROJECT_ID>.iam.gserviceaccount.com`，只有 `roles/datastore.user`，以及上面兩個 Secret 的 `secretAccessor`。
+- 表單資料存在 Firestore（`asia-east1`）集合 `contactSubmissions`，每筆記錄 `botCheck`、`notification`、`confirmation` 寄信狀態。
+- M365 未設定時，寄信狀態會記為 `skipped`，表單照常存資料。
+
+更新 Secret（不要把值貼進指令列或聊天）：
+
+```bash
+read -rs V && printf %s "$V" | gcloud secrets versions add <secret-name> --project <PROJECT_ID> --data-file=- && unset V
+```
+
+部署腳本只部署已 commit 的程式碼，映像檔以 commit SHA 標記，Cloud Run 版本會帶 `git-sha` label。
+
 ## 監控與日誌
 
 ### 查看日誌
