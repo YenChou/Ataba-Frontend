@@ -71,11 +71,11 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="mt-8 pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <div className="text-gray-400 text-sm">
+            <div className="text-gray-400 text-sm text-center md:text-left">
               © {currentYear} Ataba Company. All rights reserved.
             </div>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <div className="text-gray-400 text-sm">
+              <div className="text-gray-400 text-sm text-center md:text-left">
                 Suites 1501-2. 15/F.. Chinachem Johnston Plaza, 178-186 Johnston Road, Wanchai, Hong Kong
               </div>
               {/*<Link*/}
