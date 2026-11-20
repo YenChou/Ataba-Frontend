@@ -29,6 +29,7 @@ function ProductsContent() {
     } else {
       setSelectedType(null)
     }
+    setCurrentPage(1)
   }, [typeParam])
 
   // Filter products by type
@@ -37,7 +38,7 @@ function ProductsContent() {
     : productsList
 
   // Sort products
-  const sortedProducts = filteredProducts.sort((a, b) => {
+  const sortedProducts = [...filteredProducts].sort((a, b) => {
     // Sort by type sort_order first, then by product sort_order
     const typeA = productTypes.find(t => t.id === a.type_id)?.sort_order ?? 999
     const typeB = productTypes.find(t => t.id === b.type_id)?.sort_order ?? 999
@@ -123,7 +124,7 @@ function ProductsContent() {
         {/* Product Count */}
         <div className="text-center mb-8">
           <p className="text-gray-600">
-            Showing <span className="font-semibold text-gray-900">{startIndex + 1}-{Math.min(endIndex, sortedProducts.length)}</span> of <span className="font-semibold text-gray-900">{sortedProducts.length}</span> product{sortedProducts.length !== 1 ? 's' : ''}
+            Showing <span className="font-semibold text-gray-900">{sortedProducts.length === 0 ? 0 : `${startIndex + 1}-${Math.min(endIndex, sortedProducts.length)}`}</span> of <span className="font-semibold text-gray-900">{sortedProducts.length}</span> product{sortedProducts.length !== 1 ? 's' : ''}
             {selectedType && (
               <span className="ml-1">
                 in <span className="font-semibold text-[#a42c30]">

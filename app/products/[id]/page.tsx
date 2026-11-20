@@ -9,9 +9,18 @@ import type { Product } from '@/types/product'
 // Import mock data
 const productsList = productsData as Product[]
 
+function safeDecode(value: string) {
+  try {
+    return decodeURIComponent(value)
+  } catch {
+    return value
+  }
+}
+
 export default function ProductDetailPage() {
   const params = useParams()
-  const productId = String(params.id)
+  // Product IDs can contain "/", spaces or brackets (e.g. "KC-111AP/BN"), so links encode them.
+  const productId = safeDecode(String(params.id))
 
   // Find the product by product_id
   const product = productsList.find((p) => p.product_id === productId)
@@ -170,7 +179,7 @@ export default function ProductDetailPage() {
               {relatedProducts.map((relatedProduct) => (
                 <Link
                   key={relatedProduct.product_id}
-                  href={`/products/${relatedProduct.product_id}`}
+                  href={`/products/${encodeURIComponent(relatedProduct.product_id)}`}
                   className="group bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100"
                 >
                   {/* Product Image */}
