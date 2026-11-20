@@ -1,269 +1,2883 @@
 [
   {
-    "id": 1,
-    "product_id": "AT-12D",
-    "product_name": "AT-12D Solar Calculator",
-    "type_id": 1,
-    "type_name": "Handy Calculator",
-    "description": "<p>The AT-12D is a compact, eco-friendly calculator featuring dual power (solar and battery) for reliable performance anywhere. Its sleek design and large 12-digit display make it perfect for everyday calculations.</p><p>Key features include automatic power-off function, durable plastic construction, and non-slip rubber feet for desktop stability.</p>",
-    "brief": "Compact 12-digit solar-powered calculator for everyday use",
-    "specifications": {
-      "display": "12-digit LCD",
-      "power": "Solar + Battery (LR1130)",
-      "dimensions": "120 x 72 x 10 mm",
-      "weight": "60g",
-      "functions": ["Basic arithmetic", "Percentage", "Square root", "Memory"],
-      "memory": "Independent memory (M+, M-, MR, MC)"
-    },
-    "sort_order": 1,
-    "status": "active",
-    "created_at": "2025-10-01T10:00:00Z",
-    "updated_at": "2025-10-01T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 2,
-    "product_id": "AT-8H",
-    "product_name": "AT-8H Pocket Calculator",
-    "type_id": 1,
-    "type_name": "Handy Calculator",
-    "description": "<p>Ultra-portable 8-digit calculator designed to fit in your pocket or wallet. The AT-8H combines compact size with essential calculation functions, making it ideal for shopping, travel, and quick calculations on the go.</p>",
-    "brief": "Ultra-compact 8-digit pocket calculator",
-    "specifications": {
-      "display": "8-digit LCD",
-      "power": "Button cell battery (LR54)",
-      "dimensions": "85 x 56 x 6 mm",
-      "weight": "25g",
-      "functions": ["Basic arithmetic", "Percentage"],
-      "memory": "Single memory"
-    },
-    "sort_order": 2,
-    "status": "active",
-    "created_at": "2025-09-15T10:00:00Z",
-    "updated_at": "2025-09-15T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1611224885990-ab7363d1f2a4?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 3,
-    "product_id": "AT-16D",
-    "product_name": "AT-16D Desktop Pro",
-    "type_id": 2,
-    "type_name": "Desktop Calculator",
-    "description": "<p>Professional-grade desktop calculator with extra-large 16-digit display and tilted screen for comfortable viewing. The AT-16D features oversized keys for fast and accurate input, making it perfect for accounting, finance, and business applications.</p><p>Built with quality materials for long-lasting durability in high-volume office environments.</p>",
-    "brief": "Professional 16-digit desktop calculator with large keys",
-    "specifications": {
-      "display": "16-digit LCD with tilt display",
-      "power": "Solar + Battery (AA x 1)",
-      "dimensions": "200 x 155 x 35 mm",
-      "weight": "280g",
-      "functions": ["Basic arithmetic", "Percentage", "Tax calculation", "Cost/Sell/Margin", "Grand total"],
-      "memory": "Independent memory + Grand Total memory"
-    },
-    "sort_order": 1,
-    "status": "active",
-    "created_at": "2025-08-20T10:00:00Z",
-    "updated_at": "2025-08-20T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1564939558297-fc396f18e5c7?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 4,
-    "product_id": "AT-14B",
-    "product_name": "AT-14B Business Calculator",
-    "type_id": 2,
-    "type_name": "Desktop Calculator",
-    "description": "<p>Versatile business calculator designed for retail and commercial applications. Features dedicated tax keys and markup/margin calculation functions to streamline pricing and accounting tasks.</p>",
-    "brief": "14-digit business calculator with tax and margin functions",
-    "specifications": {
-      "display": "14-digit LCD",
-      "power": "Solar + Battery (AA x 1)",
-      "dimensions": "180 x 140 x 30 mm",
-      "weight": "220g",
-      "functions": ["Basic arithmetic", "Tax +/-", "Cost/Sell/Margin", "Percentage", "Currency conversion"],
-      "memory": "Independent memory"
-    },
-    "sort_order": 2,
-    "status": "active",
-    "created_at": "2025-07-10T10:00:00Z",
-    "updated_at": "2025-07-10T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 5,
-    "product_id": "AT-991ES",
-    "product_name": "AT-991ES Scientific Calculator",
-    "type_id": 3,
-    "type_name": "Scientific Calculator",
-    "description": "<p>Advanced scientific calculator with natural textbook display, showing mathematical expressions exactly as they appear in textbooks. The AT-991ES features 417 functions including calculus, statistics, matrix calculations, and equation solving.</p><p>Perfect for high school and university students, engineers, and scientists.</p>",
-    "brief": "Advanced scientific calculator with 417 functions and natural display",
-    "specifications": {
-      "display": "Natural textbook display, 10+2 digits",
-      "power": "Battery (AAA x 1)",
-      "dimensions": "165 x 80 x 14 mm",
-      "weight": "110g",
-      "functions": ["417 functions", "Calculus (differentiation/integration)", "Matrix calculations", "Vector calculations", "Complex numbers", "Statistics", "Equation solver"],
-      "memory": "9 variables"
-    },
-    "sort_order": 1,
-    "status": "active",
-    "created_at": "2025-06-01T10:00:00Z",
-    "updated_at": "2025-06-01T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1635514569146-9a9607ecf303?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 6,
-    "product_id": "AT-570ES",
-    "product_name": "AT-570ES Student Calculator",
-    "type_id": 3,
-    "type_name": "Scientific Calculator",
-    "description": "<p>Essential scientific calculator designed specifically for middle and high school students. The AT-570ES provides 240 functions covering algebra, trigonometry, statistics, and more, meeting most school curriculum requirements.</p>",
-    "brief": "Student-friendly scientific calculator with 240 functions",
-    "specifications": {
-      "display": "Natural textbook display, 10+2 digits",
-      "power": "Battery (AAA x 1)",
-      "dimensions": "162 x 80 x 14 mm",
-      "weight": "105g",
-      "functions": ["240 functions", "Trigonometric functions", "Statistics (1-var, 2-var)", "Equation solver (linear, quadratic)", "Fraction calculations"],
-      "memory": "9 variables"
-    },
-    "sort_order": 2,
-    "status": "active",
-    "created_at": "2025-05-15T10:00:00Z",
-    "updated_at": "2025-05-15T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 7,
-    "product_id": "AT-12E",
-    "product_name": "AT-12E Eco Calculator",
-    "type_id": 1,
-    "type_name": "Handy Calculator",
-    "description": "<p><strong>NEW 2025!</strong> Our latest eco-friendly calculator made from 70% recycled plastic materials. The AT-12E combines sustainability with functionality, featuring solar power and an energy-efficient display.</p><p>Part of our Green Initiative to reduce environmental impact while delivering quality calculation tools.</p>",
-    "brief": "NEW! Eco-friendly calculator made from recycled materials",
-    "specifications": {
-      "display": "12-digit LCD",
-      "power": "Solar only (no battery required)",
-      "dimensions": "125 x 75 x 10 mm",
-      "weight": "65g",
-      "functions": ["Basic arithmetic", "Percentage", "Square root", "Memory"],
-      "memory": "Independent memory"
-    },
-    "sort_order": 1,
-    "status": "active",
-    "created_at": "2025-10-20T10:00:00Z",
-    "updated_at": "2025-10-20T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 8,
-    "product_id": "AT-FX10",
-    "product_name": "AT-FX10 Graphing Calculator",
-    "type_id": 3,
-    "type_name": "Scientific Calculator",
-    "description": "<p><strong>NEW 2025!</strong> Introducing our first graphing calculator with high-resolution LCD screen. The AT-FX10 features advanced graphing capabilities, 3D plotting, and Python programming support, making it ideal for STEM education and professional engineering applications.</p>",
-    "brief": "NEW! Advanced graphing calculator with Python support",
-    "specifications": {
-      "display": "High-resolution LCD, 192 x 64 pixels",
-      "power": "Rechargeable battery (USB-C charging)",
-      "dimensions": "185 x 90 x 20 mm",
-      "weight": "230g",
-      "functions": ["Graphing functions", "3D plotting", "Python programming", "Spreadsheet", "Geometry", "Statistics", "Financial calculations"],
-      "memory": "61KB RAM, 16MB Flash"
-    },
-    "sort_order": 2,
-    "status": "active",
-    "created_at": "2025-10-25T10:00:00Z",
-    "updated_at": "2025-10-25T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1597733336794-12d05021d510?w=800&auto=format&fit=crop"
-  },
-  {
-    "id": 9,
-    "product_id": "AT-20D",
-    "product_name": "AT-20D Print Calculator",
-    "type_id": 2,
-    "type_name": "Desktop Calculator",
-    "description": "<p>Professional printing calculator with 2-color (black/red) thermal printer. The AT-20D is perfect for accounting, retail, and financial applications where printed records are essential. Features fast printing speed and quiet operation.</p>",
-    "brief": "20-digit printing calculator with 2-color thermal printer",
-    "specifications": {
-      "display": "20-digit LCD",
-      "power": "AC adapter (included)",
-      "dimensions": "250 x 210 x 65 mm",
-      "weight": "950g",
-      "functions": ["Basic arithmetic", "Tax calculation", "Cost/Sell/Margin", "Percentage", "Currency exchange", "Grand total", "Item count"],
-      "memory": "4-key memory",
-      "printing": "2-color thermal printer, 2.4 lines/second"
-    },
-    "sort_order": 3,
-    "status": "active",
-    "created_at": "2025-04-10T10:00:00Z",
-    "updated_at": "2025-04-10T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&auto=format&fit=crop"
-  },
-  {
     "id": 10,
-    "product_id": "AT-10C",
-    "product_name": "AT-10C Colorful Calculator",
-    "type_id": 1,
-    "type_name": "Handy Calculator",
-    "description": "<p>Fun and functional calculator available in 5 vibrant colors (blue, pink, green, yellow, orange). The AT-10C combines style with practicality, featuring a 10-digit display and essential calculation functions. Perfect for students and young professionals.</p>",
-    "brief": "Stylish 10-digit calculator in vibrant colors",
+    "product_id": "DS-700",
+    "product_name": "DS-700",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers, Coordinate transformation, ENG conversion, Statistical and Regression, with protective case.</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers, Coordinate transformation, ENG conversion, Statistical and Regression, with protective case.",
     "specifications": {
-      "display": "10-digit LCD",
-      "power": "Solar + Battery (LR1130)",
-      "dimensions": "110 x 70 x 10 mm",
-      "weight": "55g",
-      "functions": ["Basic arithmetic", "Percentage", "Memory"],
-      "memory": "Single memory",
-      "colors": ["Blue", "Pink", "Green", "Yellow", "Orange"]
+      "model": "152x83x20",
+      "power": "LR44*2"
     },
-    "sort_order": 3,
+    "sort_order": 50,
     "status": "active",
-    "created_at": "2025-03-05T10:00:00Z",
-    "updated_at": "2025-03-05T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=800&auto=format&fit=crop"
+    "created_at": "2025-08-17T05:19:00Z",
+    "updated_at": "2025-08-17T05:19:00Z",
+    "primary_image": "/Product/DS-700.jpg"
   },
   {
     "id": 11,
-    "product_id": "AT-82TL",
-    "product_name": "AT-82TL Financial Calculator",
+    "product_id": "DS-701MS",
+    "product_name": "DS-701MS",
     "type_id": 3,
     "type_name": "Scientific Calculator",
-    "description": "<p>Specialized financial calculator for business analysis, investment calculations, and financial planning. The AT-82TL features TVM (Time Value of Money), cash flow analysis, amortization, and depreciation functions.</p>",
-    "brief": "Professional financial calculator for business and investment",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case, Dual power</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case, Dual power",
     "specifications": {
-      "display": "10-digit LCD, 2-line display",
-      "power": "Battery (CR2032)",
-      "dimensions": "155 x 82 x 18 mm",
-      "weight": "125g",
-      "functions": ["TVM calculations", "Cash flow (NPV, IRR)", "Amortization", "Depreciation", "Bonds", "Statistics", "Date calculations"],
-      "memory": "10 memories"
+      "model": "152x83x20",
+      "power": "Solar + LR44"
     },
-    "sort_order": 3,
+    "sort_order": 50,
     "status": "active",
-    "created_at": "2025-02-20T10:00:00Z",
-    "updated_at": "2025-02-20T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1554224311-beee4ff46026?w=800&auto=format&fit=crop"
+    "created_at": "2025-08-16T17:54:00Z",
+    "updated_at": "2025-08-16T17:54:00Z",
+    "primary_image": "/Product/DS-701MS.png"
   },
   {
     "id": 12,
-    "product_id": "AT-15W",
-    "product_name": "AT-15W Waterproof Calculator",
+    "product_id": "DS-727",
+    "product_name": "DS-727",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Parentheses, Replay, Square and Square root, Insert and Delete,with protective case, Dual power</p>",
+    "brief": "Memory, Parentheses, Replay, Square and Square root, Insert and Delete,with protective case, Dual power",
+    "specifications": {
+      "model": "143x80x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:53:00Z",
+    "updated_at": "2025-08-16T17:53:00Z",
+    "primary_image": "/Product/DS-727.png"
+  },
+  {
+    "id": 13,
+    "product_id": "DS-727EA",
+    "product_name": "DS-727EA",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Parentheses, Fractions, simplification of fractions, Integer division, Square and Square root,with protective case, Dual power</p>",
+    "brief": "Parentheses, Fractions, simplification of fractions, Integer division, Square and Square root,with protective case, Dual power",
+    "specifications": {
+      "model": "143x80x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T13:57:00Z",
+    "updated_at": "2025-08-18T13:57:00Z",
+    "primary_image": "/Product/DS-727EA.jpg"
+  },
+  {
+    "id": 14,
+    "product_id": "DS-727SC",
+    "product_name": "DS-727SC",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Parentheses, Replay, Fractions, simplification of fractions, Square and Square root, Insert and Delete,with protective case, Dual power</p>",
+    "brief": "Parentheses, Replay, Fractions, simplification of fractions, Square and Square root, Insert and Delete,with protective case, Dual power",
+    "specifications": {
+      "model": "143x80x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T00:05:00Z",
+    "updated_at": "2025-08-19T00:05:00Z",
+    "primary_image": "/Product/DS-727SC.jpg"
+  },
+  {
+    "id": 15,
+    "product_id": "DS-736",
+    "product_name": "DS-736",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations,with protective case, Dual power</p>",
+    "brief": "Memory, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations,with protective case, Dual power",
+    "specifications": {
+      "model": "152x83x20",
+      "power": "Solar + LR44"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:54:00Z",
+    "updated_at": "2025-08-16T17:54:00Z",
+    "primary_image": "/Product/DS-736.png"
+  },
+  {
+    "id": 16,
+    "product_id": "DS-738CQ",
+    "product_name": "DS-738CQ",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "161x83x20",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:57:00Z",
+    "updated_at": "2025-08-16T17:57:00Z",
+    "primary_image": "/Product/DS-738CQ.png"
+  },
+  {
+    "id": 17,
+    "product_id": "DS-742AQ",
+    "product_name": "DS-742AQ",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, 79steps Formular memory, 900steps Program memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Differentiation, Matrix calculations, 40 Scientific constants,Equation solving, Statistical  and Regression, with protective case</p>",
+    "brief": "9 Memories, 79steps Formular memory, 900steps Program memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Differentiation, Matrix calculations, 40 Scientific constants,Equation solving, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "160x80x11",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:55:00Z",
+    "updated_at": "2025-08-16T17:55:00Z",
+    "primary_image": "/Product/DS-742AQ.jpg"
+  },
+  {
+    "id": 18,
+    "product_id": "DS-742CQ",
+    "product_name": "DS-742CQ",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration,  Equation solving, Statistical  and Regression, with protective case</p>",
+    "brief": "9 Memories, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration,  Equation solving, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "160x80x11",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T05:56:00Z",
+    "updated_at": "2025-08-19T05:56:00Z",
+    "primary_image": "/Product/ds-742cq.png"
+  },
+  {
+    "id": 19,
+    "product_id": "DS-742DQ",
+    "product_name": "DS-742DQ",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Adjusting display contrast, 9 Memories, 32x88dots display, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,  Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Statistical  and Regression, with protective case, Graphing</p>",
+    "brief": "Adjusting display contrast, 9 Memories, 32x88dots display, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,  Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Statistical  and Regression, with protective case, Graphing",
+    "specifications": {
+      "model": "160x80x11",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:53:00Z",
+    "updated_at": "2025-08-16T17:53:00Z",
+    "primary_image": "/Product/ds-742dq.png"
+  },
+  {
+    "id": 20,
+    "product_id": "DS-742ES",
+    "product_name": "DS-742ES",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Textbook display,Adjusting display contrast,  9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case</p>",
+    "brief": "Textbook display,Adjusting display contrast,  9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "160x80x11",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:03:00Z",
+    "updated_at": "2025-08-16T00:03:00Z",
+    "primary_image": "/Product/ds-742es.png"
+  },
+  {
+    "id": 21,
+    "product_id": "DS-742ET",
+    "product_name": "DS-742ET",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Textbook display,Adjusting display contrast, 9 Memories, 79steps Formular memory, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Differentiation, Matrix calculations, 40 Scientific constants,Equation solving, Statistical  and Regression, with protective case</p>",
+    "brief": "Textbook display,Adjusting display contrast, 9 Memories, 79steps Formular memory, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Differentiation, Matrix calculations, 40 Scientific constants,Equation solving, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "160x80x11",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T08:01:00Z",
+    "updated_at": "2025-08-17T08:01:00Z",
+    "primary_image": "/Product/DS-742ET.jpg"
+  },
+  {
+    "id": 22,
+    "product_id": "DS-742MQ",
+    "product_name": "DS-742MQ",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "160x80x11",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T06:16:00Z",
+    "updated_at": "2025-08-17T06:16:00Z",
+    "primary_image": "/Product/DS-742MQ.png"
+  },
+  {
+    "id": 23,
+    "product_id": "DS-744",
+    "product_name": "DS-744",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration,  Equation solving, Statistical  and Regression, with protective case</p>",
+    "brief": "9 Memories, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration,  Equation solving, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "150x82x15",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T06:42:00Z",
+    "updated_at": "2025-08-17T06:42:00Z",
+    "primary_image": "/Product/DS-744.jpg"
+  },
+  {
+    "id": 24,
+    "product_id": "DS-744GC",
+    "product_name": "DS-744GC",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Adjusting display contrast, 9 Memories, 32x88dots display, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,  Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Statistical  and Regression, with protective case, Graphing</p>",
+    "brief": "Adjusting display contrast, 9 Memories, 32x88dots display, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,  Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Statistical  and Regression, with protective case, Graphing",
+    "specifications": {
+      "model": "150x82x15",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:57:00Z",
+    "updated_at": "2025-08-16T17:57:00Z",
+    "primary_image": "/Product/ds-744gc.png"
+  },
+  {
+    "id": 25,
+    "product_id": "DS-748",
+    "product_name": "DS-748",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case",
+    "specifications": {
+      "model": "160x80x11",
+      "power": "LR44"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:06:00Z",
+    "updated_at": "2025-08-16T00:06:00Z",
+    "primary_image": "/Product/DS-748 BLACK.png"
+  },
+  {
+    "id": 26,
+    "product_id": "DS-752A",
+    "product_name": "DS-752A",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations,with protective case</p>",
+    "brief": "Memory, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations,with protective case",
+    "specifications": {
+      "model": "153x78x18",
+      "power": "LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:54:00Z",
+    "updated_at": "2025-08-16T17:54:00Z",
+    "primary_image": "/Product/DS-752A.png"
+  },
+  {
+    "id": 27,
+    "product_id": "DS-752B",
+    "product_name": "DS-752B",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Fractions,Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations,with protective case, Dual power</p>",
+    "brief": "Memory, Fractions,Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations,with protective case, Dual power",
+    "specifications": {
+      "model": "153x78x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T10:37:00Z",
+    "updated_at": "2025-08-18T10:37:00Z",
+    "primary_image": "/Product/ds-752b.png"
+  },
+  {
+    "id": 28,
+    "product_id": "DS-752C",
+    "product_name": "DS-752C",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Fractions,Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Equation solving, Statistical calculations,with protective case</p>",
+    "brief": "Memory, Fractions,Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Equation solving, Statistical calculations,with protective case",
+    "specifications": {
+      "model": "153x78x18",
+      "power": "LR1130*2"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T03:03:00Z",
+    "updated_at": "2025-08-17T03:03:00Z",
+    "primary_image": "/Product/DS-752C.jpg"
+  },
+  {
+    "id": 29,
+    "product_id": "DS-754A",
+    "product_name": "DS-754A",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations</p>",
+    "brief": "Memory, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical calculations",
+    "specifications": {
+      "model": "148x74x11",
+      "power": "LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:07:00Z",
+    "updated_at": "2025-08-16T00:07:00Z",
+    "primary_image": "/Product/DS-754A.jpg"
+  },
+  {
+    "id": 30,
+    "product_id": "DS-754C",
+    "product_name": "DS-754C",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Fractions,Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Equation solving, Statistical calculations,</p>",
+    "brief": "Memory, Fractions,Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations,Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, Equation solving, Statistical calculations,",
+    "specifications": {
+      "model": "148x74x11",
+      "power": "LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:55:00Z",
+    "updated_at": "2025-08-16T17:55:00Z",
+    "primary_image": "/Product/DS-754C.png"
+  },
+  {
+    "id": 31,
+    "product_id": "DS-754ES",
+    "product_name": "DS-754ES",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Textbook display,Adjusting display contrast,  9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression</p>",
+    "brief": "Textbook display,Adjusting display contrast,  9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression",
+    "specifications": {
+      "model": "148x74x11",
+      "power": "LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:08:00Z",
+    "updated_at": "2025-08-16T00:08:00Z",
+    "primary_image": "/Product/DS-754ES.jpg"
+  },
+  {
+    "id": 32,
+    "product_id": "DS-754ET",
+    "product_name": "DS-754ET",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Textbook display,Adjusting display contrast, 9 Memories, 79steps Formular memory, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Differentiation, Matrix calculations, 40 Scientific constants,Equation solving, Statistical  and Regression</p>",
+    "brief": "Textbook display,Adjusting display contrast, 9 Memories, 79steps Formular memory, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration, Differentiation, Matrix calculations, 40 Scientific constants,Equation solving, Statistical  and Regression",
+    "specifications": {
+      "model": "148x74x11",
+      "power": "LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T02:00:00Z",
+    "updated_at": "2025-08-18T02:00:00Z",
+    "primary_image": "/Product/ds-754et.png"
+  },
+  {
+    "id": 33,
+    "product_id": "DS-754MQ",
+    "product_name": "DS-754MQ",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression",
+    "specifications": {
+      "model": "148x74x11",
+      "power": "LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:54:00Z",
+    "updated_at": "2025-08-16T17:54:00Z",
+    "primary_image": "/Product/DS-754MQ.png"
+  },
+  {
+    "id": 35,
+    "product_id": "DS-802",
+    "product_name": "DS-802",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Two Expression Formular memory, Parentheses, Replay, Fractions, Integer division, Learn mode,   Choose the levels of Learn difficulty,  Place value, Roots and powers, with protective case, Dual power</p>",
+    "brief": "Two Expression Formular memory, Parentheses, Replay, Fractions, Integer division, Learn mode,   Choose the levels of Learn difficulty,  Place value, Roots and powers, with protective case, Dual power",
+    "specifications": {
+      "model": "152x70x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T22:08:00Z",
+    "updated_at": "2025-08-18T22:08:00Z",
+    "primary_image": "/Product/DS-802.jpg"
+  },
+  {
+    "id": 36,
+    "product_id": "DS-802FS",
+    "product_name": "DS-802FS",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case, Dual power</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case, Dual power",
+    "specifications": {
+      "model": "152x70x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:09:00Z",
+    "updated_at": "2025-08-16T12:09:00Z",
+    "primary_image": "/Product/DS-802FS.jpg"
+  },
+  {
+    "id": 37,
+    "product_id": "DS-802S",
+    "product_name": "DS-802S",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>5 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical  and  Linear Regression, with protective case, Dual power</p>",
+    "brief": "5 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, Statistical  and  Linear Regression, with protective case, Dual power",
+    "specifications": {
+      "model": "152x70x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:09:00Z",
+    "updated_at": "2025-08-16T12:09:00Z",
+    "primary_image": "/Product/DS-802S.jpg"
+  },
+  {
+    "id": 38,
+    "product_id": "DS-803MS",
+    "product_name": "DS-803MS",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case, Dual power</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, with protective case, Dual power",
+    "specifications": {
+      "model": "152x78x18",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T15:26:00Z",
+    "updated_at": "2025-08-17T15:26:00Z",
+    "primary_image": "/Product/DS-803MS BLACK.png"
+  },
+  {
+    "id": 39,
+    "product_id": "DS-804CQ",
+    "product_name": "DS-804CQ",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration,  Equation solving, Statistical  and Regression</p>",
+    "brief": "9 Memories, 79steps Formular memory,  Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Base-n calculations, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Complex number, Integration,  Equation solving, Statistical  and Regression",
+    "specifications": {
+      "model": "163x88x11",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:10:00Z",
+    "updated_at": "2025-08-16T12:10:00Z",
+    "primary_image": "/Product/DS-804CQ BLUE.png"
+  },
+  {
+    "id": 40,
+    "product_id": "DS-804MS",
+    "product_name": "DS-804MS",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, Dual power</p>",
+    "brief": "9 Memories, Replay and Answer function, Fractions, Trigonometrics and Inverse trigonometrics, Hyperbolic and Inverse hyperbolic, Sexagesimal calculations, Permutation and Combination, Logarithms and exponent, Roots and powers,  Coordinate transformation, ENG conversion, Statistical  and Regression, Dual power",
+    "specifications": {
+      "model": "163x88x11",
+      "power": "Solar + LR1130"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:10:00Z",
+    "updated_at": "2025-08-16T12:10:00Z",
+    "primary_image": "/Product/DS-804MS.jpg"
+  },
+  {
+    "id": 48,
+    "product_id": "DS-738AR",
+    "product_name": "DS-738AR",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Percentage, Square root, Metric conversion, Tax function, Currency conversion, Cost/Sell/Margin, Saving calculation, Loan calculation, with protective case</p>",
+    "brief": "Memory, Percentage, Square root, Metric conversion, Tax function, Currency conversion, Cost/Sell/Margin, Saving calculation, Loan calculation, with protective case",
+    "specifications": {
+      "model": "161x83x20",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T21:56:00Z",
+    "updated_at": "2025-08-16T21:56:00Z",
+    "primary_image": "/Product/DS-738AR.jpg"
+  },
+  {
+    "id": 49,
+    "product_id": "DS-738ARII",
+    "product_name": "DS-738ARII",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>Memory, Percentage,Square root, Tax function, Currency conversion, Saving calculation, Loan calculation, AMORT calculation, Cash flow calculation, with protective case</p>",
+    "brief": "Memory, Percentage,Square root, Tax function, Currency conversion, Saving calculation, Loan calculation, AMORT calculation, Cash flow calculation, with protective case",
+    "specifications": {
+      "model": "161x83x20",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T16:48:00Z",
+    "updated_at": "2025-08-18T16:48:00Z",
+    "primary_image": "/Product/DS-738ARII.jpg"
+  },
+  {
+    "id": 50,
+    "product_id": "DS-738ARIII",
+    "product_name": "DS-738ARIII",
+    "type_id": 3,
+    "type_name": "Scientific Calculator",
+    "description": "<p>10 Memories, Replay and Answer function, Constants setting and calculation, Parentheses, Percentage, Delete, Factorial, Trigonometrics, Hyperbolic, Permutation and Combination, Square root, Saving calculation, Loan calculation, AMORT calculation, Cash flow calculation, Bond worksheet for calculating, Depreciation calculation, Interest conversion,  with protective case</p>",
+    "brief": "10 Memories, Replay and Answer function, Constants setting and calculation, Parentheses, Percentage, Delete, Factorial, Trigonometrics, Hyperbolic, Permutation and Combination, Square root, Saving calculation, Loan calculation, AMORT calculation, Cash flow calculation, Bond worksheet for calculating, Depreciation calculation, Interest conversion,  with protective case",
+    "specifications": {
+      "model": "161x83x20",
+      "power": "CR2025"
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T21:23:00Z",
+    "updated_at": "2025-08-16T21:23:00Z",
+    "primary_image": "/Product/DS-738ARIII.jpg"
+  },
+  {
+    "id": 52,
+    "product_id": "KC-101TB",
+    "product_name": "KC-101TB",
     "type_id": 1,
     "type_name": "Handy Calculator",
-    "description": "<p>Durable waterproof calculator designed for use in wet environments such as construction sites, kitchens, laboratories, and outdoor applications. IPX7 rated for water resistance, with sealed keys and rubberized body.</p>",
-    "brief": "IPX7 waterproof calculator for harsh environments",
+    "description": "",
+    "brief": "2-line display/ Memory/ Percentage/ Square root/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ Metal top",
     "specifications": {
-      "display": "15-digit LCD",
-      "power": "Solar + Battery (AAA x 1)",
-      "dimensions": "145 x 95 x 20 mm",
-      "weight": "180g",
-      "functions": ["Basic arithmetic", "Percentage", "Square root", "Memory"],
-      "memory": "Independent memory",
-      "waterproof": "IPX7 rating"
+      "model": "133x77x11",
+      "power": "LR1130",
+      "functions": [
+        "2-line display",
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "Metal top"
+      ]
     },
-    "sort_order": 4,
+    "sort_order": 50,
     "status": "active",
-    "created_at": "2025-01-15T10:00:00Z",
-    "updated_at": "2025-01-15T10:00:00Z",
-    "primary_image": "https://images.unsplash.com/photo-1611329532992-0b18c469d8b3?w=800&auto=format&fit=crop"
+    "created_at": "2025-08-16T11:08:00Z",
+    "updated_at": "2025-08-16T11:08:00Z",
+    "primary_image": "/Product/KC-101TB.jpg"
+  },
+  {
+    "id": 53,
+    "product_id": "KC-101TL",
+    "product_name": "KC-101TL",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "2-line display/ Percentage/ Tax function/ Cost,sell,margin/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ Metal top",
+    "specifications": {
+      "model": "133x77x11",
+      "power": "LR1130",
+      "functions": [
+        "2-line display",
+        "Percentage",
+        "Tax function",
+        "Cost,sell,margin",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:08:00Z",
+    "updated_at": "2025-08-16T11:08:00Z",
+    "primary_image": "/Product/KC-101TL.png"
+  },
+  {
+    "id": 54,
+    "product_id": "KC-108",
+    "product_name": "KC-108",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root",
+    "specifications": {
+      "model": "92x59x9",
+      "power": "LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:08:00Z",
+    "updated_at": "2025-08-16T11:08:00Z",
+    "primary_image": "/Product/KC-108AP BLACK.png"
+  },
+  {
+    "id": 55,
+    "product_id": "KC-109",
+    "product_name": "KC-109",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "112x68x14",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:08:00Z",
+    "updated_at": "2025-08-16T11:08:00Z",
+    "primary_image": "/Product/KC-109AP.png"
+  },
+  {
+    "id": 56,
+    "product_id": "KC-110",
+    "product_name": "KC-110",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/ With protective case",
+    "specifications": {
+      "model": "94x61x10",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power",
+        "With protective case"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-15T14:12:00Z",
+    "updated_at": "2025-08-15T14:12:00Z",
+    "primary_image": "/Product/KC-110AP.png"
+  },
+  {
+    "id": 57,
+    "product_id": "KC-111AP/BN",
+    "product_name": "KC-111AP/BN",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ with  string or keychain",
+    "specifications": {
+      "model": "100x59x9",
+      "power": "LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "with  string or keychain"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:09:00Z",
+    "updated_at": "2025-08-16T11:09:00Z",
+    "primary_image": "/Product/KC-111AP WHITE.png"
+  },
+  {
+    "id": 58,
+    "product_id": "KC-112",
+    "product_name": "KC-112",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "112x68x14",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:09:00Z",
+    "updated_at": "2025-08-16T11:09:00Z",
+    "primary_image": "/Product/KC-112AP BLUE.png"
+  },
+  {
+    "id": 59,
+    "product_id": "KC-112AT",
+    "product_name": "KC-112AT",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Tax calculation/ Dual power",
+    "specifications": {
+      "model": "112x68x14",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Tax calculation",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T16:20:00Z",
+    "updated_at": "2025-08-18T16:20:00Z",
+    "primary_image": "/Product/KC-112AT WHITE.png"
+  },
+  {
+    "id": 60,
+    "product_id": "KC-118C",
+    "product_name": "KC-118C",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ 112 steps check&correct/ Backspace key /Metal top/ Dual power",
+    "specifications": {
+      "model": "118x67x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "112 steps check&correct",
+        "Backspace key",
+        "Metal top",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T16:51:00Z",
+    "updated_at": "2025-08-17T16:51:00Z",
+    "primary_image": "/Product/KC-118C.png"
+  },
+  {
+    "id": 60,
+    "product_id": "KC-118",
+    "product_name": "KC-118",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Tax calculation/ Backspace key /Metal top/ Dual power",
+    "specifications": {
+      "model": "118x67x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Tax calculation",
+        "Backspace key",
+        "Metal top",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T16:51:00Z",
+    "updated_at": "2025-08-17T16:51:00Z",
+    "primary_image": "/Product/KC-118AT.png"
+  },
+  {
+    "id": 62,
+    "product_id": "KC-122AP",
+    "product_name": "KC-122AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Tax calculation/ Currency conversion/ Dual power/ With protective case",
+    "specifications": {
+      "model": "130x83x16",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Tax calculation",
+        "Currency conversion",
+        "Dual power",
+        "With protective case"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-15T14:12:00Z",
+    "updated_at": "2025-08-15T14:12:00Z",
+    "primary_image": "/Product/KC-122AP.png"
+  },
+  {
+    "id": 63,
+    "product_id": "KC-123AP",
+    "product_name": "KC-123AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "88x56x9",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:09:00Z",
+    "updated_at": "2025-08-16T11:09:00Z",
+    "primary_image": "/Product/KC-123AP.png"
+  },
+  {
+    "id": 65,
+    "product_id": "KC-127",
+    "product_name": "KC-127",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ With protective case",
+    "specifications": {
+      "model": "99x58x10",
+      "power": "LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "With protective case"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T02:33:00Z",
+    "updated_at": "2025-08-17T02:33:00Z",
+    "primary_image": "/Product/KC-127AP.png"
+  },
+  {
+    "id": 66,
+    "product_id": "KC-128BT",
+    "product_name": "KC-128BT",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Tax calculation/ Backspace key/ Dual power",
+    "specifications": {
+      "model": "118x67x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Tax calculation",
+        "Backspace key",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:10:00Z",
+    "updated_at": "2025-08-16T11:10:00Z",
+    "primary_image": "/Product/KC-128BT.png"
+  },
+  {
+    "id": 66,
+    "product_id": "KC-128TR",
+    "product_name": "KC-128TR",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Tax calculation/ Backspace key/ Cost,sell,margin/ Dual power",
+    "specifications": {
+      "model": "118x67x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Tax calculation",
+        "Backspace key",
+        "Cost,sell,margin",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:10:00Z",
+    "updated_at": "2025-08-16T11:10:00Z",
+    "primary_image": "/Product/KC-128TR.png"
+  },
+  {
+    "id": 67,
+    "product_id": "KC-128TL",
+    "product_name": "KC-128TL",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "2-line display/ Percentage/ Tax function/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ Dual power",
+    "specifications": {
+      "model": "118x67x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "2-line display",
+        "Percentage",
+        "Tax function",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:10:00Z",
+    "updated_at": "2025-08-16T11:10:00Z",
+    "primary_image": "/Product/KC-128TL.jpg"
+  },
+  {
+    "id": 69,
+    "product_id": "KC-130",
+    "product_name": "KC-130",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/ Metal top",
+    "specifications": {
+      "model": "101x60x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T14:42:00Z",
+    "updated_at": "2025-08-17T14:42:00Z",
+    "primary_image": "/Product/KC-130AP.png"
+  },
+  {
+    "id": 70,
+    "product_id": "KC-135",
+    "product_name": "KC-135",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/",
+    "specifications": {
+      "model": "98x62x9",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:11:00Z",
+    "updated_at": "2025-08-16T11:11:00Z",
+    "primary_image": "/Product/KC-135AP.png"
+  },
+  {
+    "id": 71,
+    "product_id": "KC-135C",
+    "product_name": "KC-135C",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ 112 steps check&correct/ Backspace key/ Dual power",
+    "specifications": {
+      "model": "99x62x9",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "112 steps check&correct",
+        "Backspace key",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:11:00Z",
+    "updated_at": "2025-08-16T11:11:00Z",
+    "primary_image": "/Product/KC-135C.jpg"
+  },
+  {
+    "id": 72,
+    "product_id": "KC-136AP",
+    "product_name": "KC-136AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root",
+    "specifications": {
+      "model": "98x64x9",
+      "power": "LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:11:00Z",
+    "updated_at": "2025-08-16T11:11:00Z",
+    "primary_image": "/Product/KC-136AP BLACK.png"
+  },
+  {
+    "id": 73,
+    "product_id": "KC-137AP",
+    "product_name": "KC-137AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/",
+    "specifications": {
+      "model": "90x58x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:12:00Z",
+    "updated_at": "2025-08-16T11:12:00Z",
+    "primary_image": "/Product/KC-137AP.png"
+  },
+  {
+    "id": 74,
+    "product_id": "KC-138",
+    "product_name": "KC-138",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/ Backspace key",
+    "specifications": {
+      "model": "101x60x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power",
+        "Backspace key"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:12:00Z",
+    "updated_at": "2025-08-16T11:12:00Z",
+    "primary_image": "/Product/KC-138AP.png"
+  },
+  {
+    "id": 75,
+    "product_id": "KC-139AP",
+    "product_name": "KC-139AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root",
+    "specifications": {
+      "model": "85x54x7",
+      "power": "LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:12:00Z",
+    "updated_at": "2025-08-16T11:12:00Z",
+    "primary_image": "/Product/KC-139AP.png"
+  },
+  {
+    "id": 76,
+    "product_id": "KC-146",
+    "product_name": "KC-146",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Dual power",
+    "specifications": {
+      "model": "120x75x12",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T13:15:00Z",
+    "updated_at": "2025-08-18T13:15:00Z",
+    "primary_image": "/Product/KC-146AP BLUE.png"
+  },
+  {
+    "id": 77,
+    "product_id": "KC-150",
+    "product_name": "KC-150",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/ Metal top",
+    "specifications": {
+      "model": "117x70x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:12:00Z",
+    "updated_at": "2025-08-16T11:12:00Z",
+    "primary_image": "/Product/KC-150AP.png"
+  },
+  {
+    "id": 80,
+    "product_id": "KC-160AP",
+    "product_name": "KC-160AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/",
+    "specifications": {
+      "model": "94x60x11",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T04:05:00Z",
+    "updated_at": "2025-08-17T04:05:00Z",
+    "primary_image": "/Product/KC-160AP GREEN.png"
+  },
+  {
+    "id": 81,
+    "product_id": "KC-161AP",
+    "product_name": "KC-161AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Currency conversion/ Dual power/",
+    "specifications": {
+      "model": "105x72x11",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Currency conversion",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T04:05:00Z",
+    "updated_at": "2025-08-17T04:05:00Z",
+    "primary_image": "/Product/KC-161AP.png"
+  },
+  {
+    "id": 82,
+    "product_id": "KC-162AQ",
+    "product_name": "KC-162AQ",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/",
+    "specifications": {
+      "model": "123x80x24",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T04:05:00Z",
+    "updated_at": "2025-08-17T04:05:00Z",
+    "primary_image": "/Product/KC-162AQ.png"
+  },
+  {
+    "id": 86,
+    "product_id": "KC-187",
+    "product_name": "KC-187",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/ Backspace key",
+    "specifications": {
+      "model": "98x62x11",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power",
+        "Backspace key"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T22:28:00Z",
+    "updated_at": "2025-08-17T22:28:00Z",
+    "primary_image": "/Product/KC-187AP BLACK.png"
+  },
+  {
+    "id": 89,
+    "product_id": "KC-190",
+    "product_name": "KC-190",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power/ With protective case",
+    "specifications": {
+      "model": "123x75x12",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power",
+        "With protective case"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T04:06:00Z",
+    "updated_at": "2025-08-17T04:06:00Z",
+    "primary_image": "/Product/KC-190AP.png"
+  },
+  {
+    "id": 90,
+    "product_id": "KC-225",
+    "product_name": "KC-225",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "118x70x10",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T04:06:00Z",
+    "updated_at": "2025-08-17T04:06:00Z",
+    "primary_image": "/Product/KC-225AP.png"
+  },
+  {
+    "id": 91,
+    "product_id": "KC-226AP",
+    "product_name": "KC-226AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "115x62x16",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T04:06:00Z",
+    "updated_at": "2025-08-17T04:06:00Z",
+    "primary_image": "/Product/KC-226AP.png"
+  },
+  {
+    "id": 93,
+    "product_id": "KC-228",
+    "product_name": "KC-228",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "115x65x12",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T22:27:00Z",
+    "updated_at": "2025-08-18T22:27:00Z",
+    "primary_image": "/Product/KC-228AP BLUE.png"
+  },
+  {
+    "id": 94,
+    "product_id": "KC-278AP",
+    "product_name": "KC-278AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "100x56x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T04:06:00Z",
+    "updated_at": "2025-08-17T04:06:00Z",
+    "primary_image": "/Product/KC-278AP BLUE.png"
+  },
+  {
+    "id": 95,
+    "product_id": "KC-279AP",
+    "product_name": "KC-279AP",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "118x66x8",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T19:05:00Z",
+    "updated_at": "2025-08-18T19:05:00Z",
+    "primary_image": "/Product/KC-279AP.png"
+  },
+  {
+    "id": 97,
+    "product_id": "CD-120",
+    "product_name": "CD-120",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Adjustable display/ Decimal place and rounding selector/ Memory/ Percentage/ Square root/ Backspace key/ MU/  120 steps check&correct/ Dual power",
+    "specifications": {
+      "model": "150x135x34",
+      "power": "Solar + LR44",
+      "functions": [
+        "Adjustable display",
+        "Decimal place and rounding selector",
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "MU",
+        "120 steps check&correct",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T11:44:00Z",
+    "updated_at": "2025-08-18T11:44:00Z",
+    "primary_image": "/Product/KT-120AR.png"
+  },
+  {
+    "id": 100,
+    "product_id": "KT-210TE",
+    "product_name": "KT-210TE",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Tax calculation/ Currency conversion/ Dual power / Metal top",
+    "specifications": {
+      "model": "138x103x31",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Tax calculation",
+        "Currency conversion",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:15:00Z",
+    "updated_at": "2025-08-16T11:15:00Z",
+    "primary_image": "/Product/KT-210TE.png"
+  },
+  {
+    "id": 101,
+    "product_id": "KT-211",
+    "product_name": "KT-211",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ MU/ Dual power",
+    "specifications": {
+      "model": "138x104x31",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "MU",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T06:43:00Z",
+    "updated_at": "2025-08-19T06:43:00Z",
+    "primary_image": "/Product/KT-211.png"
+  },
+  {
+    "id": 104,
+    "product_id": "KT-214",
+    "product_name": "KT-214",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/  Dual power",
+    "specifications": {
+      "model": "130x100x21",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T06:50:00Z",
+    "updated_at": "2025-08-19T06:50:00Z",
+    "primary_image": "/Product/KT-214AP MINT.png"
+  },
+  {
+    "id": 105,
+    "product_id": "KT-215AP",
+    "product_name": "KT-215AP",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/  Dual power",
+    "specifications": {
+      "model": "130x98x22",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:17:00Z",
+    "updated_at": "2025-08-16T11:17:00Z",
+    "primary_image": "/Product/KT-215AP.png"
+  },
+  {
+    "id": 106,
+    "product_id": "KT-216AP",
+    "product_name": "KT-216AP",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/  Dual power",
+    "specifications": {
+      "model": "130x98x22",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T07:49:00Z",
+    "updated_at": "2025-08-19T07:49:00Z",
+    "primary_image": "/Product/KT-216AP BLACK.png"
+  },
+  {
+    "id": 109,
+    "product_id": "KT-218",
+    "product_name": "KT-218",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "118x76x20",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-15T14:14:00Z",
+    "updated_at": "2025-08-15T14:14:00Z",
+    "primary_image": "/Product/KT-218AP BLACK.png"
+  },
+  {
+    "id": 112,
+    "product_id": "KT-230AP",
+    "product_name": "KT-230AP",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Adjustable display/ Memory/ Percentage/ Square root/  Dual power /Metal top",
+    "specifications": {
+      "model": "143x105x20",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Adjustable display",
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T04:07:00Z",
+    "updated_at": "2025-08-19T04:07:00Z",
+    "primary_image": "/Product/KT-230AP.png"
+  },
+  {
+    "id": 113,
+    "product_id": "KT-235AP",
+    "product_name": "KT-235AP",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/  Dual power",
+    "specifications": {
+      "model": "155x95x14",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T06:47:00Z",
+    "updated_at": "2025-08-19T06:47:00Z",
+    "primary_image": "/Product/KT-235AP.png"
+  },
+  {
+    "id": 114,
+    "product_id": "KT-236BT",
+    "product_name": "KT-236BT",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Backspace key/ GT key/ Tax calculation/  Dual power",
+    "specifications": {
+      "model": "138x104x25",
+      "power": "Solar + LR44",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:18:00Z",
+    "updated_at": "2025-08-16T11:18:00Z",
+    "primary_image": "/Product/KT-236BT.png"
+  },
+  {
+    "id": 115,
+    "product_id": "KT-236C",
+    "product_name": "KT-236C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/ Backspace key/ Tax calculation/ Check&correct/  Dual power",
+    "specifications": {
+      "model": "138x104x25",
+      "power": "Solar + LR44",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "Tax calculation",
+        "Check&correct",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T06:59:00Z",
+    "updated_at": "2025-08-19T06:59:00Z",
+    "primary_image": "/Product/KT-236C.jpg"
+  },
+  {
+    "id": 116,
+    "product_id": "KT-250AR",
+    "product_name": "KT-250AR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/  Backspace key/ Dual power",
+    "specifications": {
+      "model": "130x100x23",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Backspace key",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:19:00Z",
+    "updated_at": "2025-08-16T11:19:00Z",
+    "primary_image": "/Product/KT-250.png"
+  },
+  {
+    "id": 119,
+    "product_id": "KT-270C",
+    "product_name": "KT-270C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/  Backspace key/ 112 steps check&correct/ Dual power / Metal top",
+    "specifications": {
+      "model": "138x103x31",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "112 steps check&correct",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:19:00Z",
+    "updated_at": "2025-08-16T11:19:00Z",
+    "primary_image": "/Product/KT-270C.png"
+  },
+  {
+    "id": 122,
+    "product_id": "KT-290",
+    "product_name": "KT-290",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/ Backspace key/ GT key/ Dual power / Metal top",
+    "specifications": {
+      "model": "168x105x34",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T05:12:00Z",
+    "updated_at": "2025-08-19T05:12:00Z",
+    "primary_image": "/Product/KT-290.png"
+  },
+  {
+    "id": 123,
+    "product_id": "KT-290C",
+    "product_name": "KT-290C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/ 112 steps check&correct/ Dual power / Metal top",
+    "specifications": {
+      "model": "168x105x34",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "112 steps check&correct",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T11:20:00Z",
+    "updated_at": "2025-08-16T11:20:00Z",
+    "primary_image": "/Product/KT-290C.jpg"
+  },
+  {
+    "id": 124,
+    "product_id": "KT-350C",
+    "product_name": "KT-350C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/ GT key/ 112 steps check&correct/ Dual power / Metal top",
+    "specifications": {
+      "model": "155x115x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "112 steps check&correct",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T22:53:00Z",
+    "updated_at": "2025-08-18T22:53:00Z",
+    "primary_image": "/Product/KT-350C.png"
+  },
+  {
+    "id": 125,
+    "product_id": "KT-350CT",
+    "product_name": "KT-350CT",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/ GT key/ Tax calculation/  Dual power / Metal top",
+    "specifications": {
+      "model": "155x115x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:10:00Z",
+    "updated_at": "2025-08-16T12:10:00Z",
+    "primary_image": "/Product/KT-350CT.png"
+  },
+  {
+    "id": 126,
+    "product_id": "KT-350TL",
+    "product_name": "KT-350TL",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Percentage/ Tax function/ Cost,sell,margin/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ Dual power / Metal top",
+    "specifications": {
+      "model": "155x115x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "2-line display",
+        "Percentage",
+        "Tax function",
+        "Cost,sell,margin",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:10:00Z",
+    "updated_at": "2025-08-16T12:10:00Z",
+    "primary_image": "/Product/KT-350TL.png"
+  },
+  {
+    "id": 127,
+    "product_id": "KT-351C",
+    "product_name": "KT-351C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/  112 steps check&correct/ Dual power / Metal top",
+    "specifications": {
+      "model": "170x100x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "112 steps check&correct",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:10:00Z",
+    "updated_at": "2025-08-16T12:10:00Z",
+    "primary_image": "/Product/KT-351C.png"
+  },
+  {
+    "id": 128,
+    "product_id": "KT-351CT",
+    "product_name": "KT-351CT",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/  Backspace key/ GT key/ Tax calculation/  Dual power / Metal top",
+    "specifications": {
+      "model": "170x100x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:58:00Z",
+    "updated_at": "2025-08-16T17:58:00Z",
+    "primary_image": "/Product/KT-351BT.jpg"
+  },
+  {
+    "id": 129,
+    "product_id": "KT-351TL",
+    "product_name": "KT-351TL",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Percentage/ Tax function/ Cost,sell,margin/ Review and correct up to 1000 entries/ Recall calculations stored/ Delete/ Dual power / Metal top",
+    "specifications": {
+      "model": "170x100x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "2-line display",
+        "Percentage",
+        "Tax function",
+        "Cost,sell,margin",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Delete",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:11:00Z",
+    "updated_at": "2025-08-16T12:11:00Z",
+    "primary_image": "/Product/KT-351TL.png"
+  },
+  {
+    "id": 130,
+    "product_id": "KT-354TR",
+    "product_name": "KT-354TR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/  Backspace key/ Tax calculation/ Cost,sell,margin/  Dual power",
+    "specifications": {
+      "model": "170x100x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Backspace key",
+        "Tax calculation",
+        "Cost,sell,margin",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T07:26:00Z",
+    "updated_at": "2025-08-19T07:26:00Z",
+    "primary_image": "/Product/KT-354TR.png"
+  },
+  {
+    "id": 131,
+    "product_id": "KT-356TR",
+    "product_name": "KT-356TR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/  Backspace key/ GT key/ Tax calculation/ Cost,sell,margin/  Dual power",
+    "specifications": {
+      "model": "155x115x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Cost,sell,margin",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:58:00Z",
+    "updated_at": "2025-08-16T17:58:00Z",
+    "primary_image": "/Product/KT-356TR.jpg"
+  },
+  {
+    "id": 132,
+    "product_id": "KT-360BT",
+    "product_name": "KT-360BT",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/  Square root/ Tax calculation/ Dual power",
+    "specifications": {
+      "model": "140x121x24",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Tax calculation",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T03:43:00Z",
+    "updated_at": "2025-08-19T03:43:00Z",
+    "primary_image": "/Product/KT-360BT.png"
+  },
+  {
+    "id": 133,
+    "product_id": "KT-430",
+    "product_name": "KT-430",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/  Square root/ Dual power",
+    "specifications": {
+      "model": "125x107x24",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:13:00Z",
+    "updated_at": "2025-08-16T12:13:00Z",
+    "primary_image": "/Product/KT-430AP BLACK.png"
+  },
+  {
+    "id": 134,
+    "product_id": "KT-431",
+    "product_name": "KT-431",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/  Square root/  Dual power",
+    "specifications": {
+      "model": "127x105x22",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:13:00Z",
+    "updated_at": "2025-08-16T12:13:00Z",
+    "primary_image": "/Product/KT-431AR.png"
+  },
+  {
+    "id": 135,
+    "product_id": "KT-431C",
+    "product_name": "KT-431C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/  105 steps check&correct/  Dual power",
+    "specifications": {
+      "model": "127x105x22",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "105 steps check&correct",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:54:00Z",
+    "updated_at": "2025-08-16T17:54:00Z",
+    "primary_image": "/Product/KT-431C.jpg"
+  },
+  {
+    "id": 136,
+    "product_id": "KT-432",
+    "product_name": "KT-432",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/  Square root/  Dual power",
+    "specifications": {
+      "model": "127x105x24",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T03:49:00Z",
+    "updated_at": "2025-08-19T03:49:00Z",
+    "primary_image": "/Product/KT-432AQ.png"
+  },
+  {
+    "id": 140,
+    "product_id": "KT-612",
+    "product_name": "KT-612",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/  Dual power",
+    "specifications": {
+      "model": "153x96x22",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:13:00Z",
+    "updated_at": "2025-08-16T12:13:00Z",
+    "primary_image": "/Product/KT-612AP.png"
+  },
+  {
+    "id": 141,
+    "product_id": "DD-722",
+    "product_name": "DD-722",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Adjustable display/ Memory/  Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "196x156x32",
+      "power": "Solar + LR44",
+      "functions": [
+        "Adjustable display",
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:19:00Z",
+    "updated_at": "2025-08-16T00:19:00Z",
+    "primary_image": "/Product/DD-812.png"
+  },
+  {
+    "id": 142,
+    "product_id": "DF-120C",
+    "product_name": "DF-120C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/ 112 steps check&correct/ Dual power / Metal top",
+    "specifications": {
+      "model": "170x122x35",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "112 steps check&correct",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:59:00Z",
+    "updated_at": "2025-08-16T17:59:00Z",
+    "primary_image": "/Product/DF-120C.png"
+  },
+  {
+    "id": 143,
+    "product_id": "DF-120V",
+    "product_name": "DF-120V",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/ MU key/ GT key/ Dual power",
+    "specifications": {
+      "model": "170x122x35",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "MU key",
+        "GT key",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:20:00Z",
+    "updated_at": "2025-08-16T00:20:00Z",
+    "primary_image": "/Product/DF-120AQ.png"
+  },
+  {
+    "id": 144,
+    "product_id": "DF-120VTB",
+    "product_name": "DF-120VTB",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Memory/ Percentage/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ Dual power",
+    "specifications": {
+      "model": "170x122x35",
+      "power": "Solar + LR1130",
+      "functions": [
+        "2-line display",
+        "Memory",
+        "Percentage",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:20:00Z",
+    "updated_at": "2025-08-16T00:20:00Z",
+    "primary_image": "/Product/DF-120VTB.jpg"
+  },
+  {
+    "id": 145,
+    "product_id": "DF-120VTL",
+    "product_name": "DF-120VTL",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Percentage/ Tax function/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ CLEAR key/ Dual power",
+    "specifications": {
+      "model": "170x122x35",
+      "power": "Solar + LR1130",
+      "functions": [
+        "2-line display",
+        "Percentage",
+        "Tax function",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "CLEAR key",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T06:40:00Z",
+    "updated_at": "2025-08-19T06:40:00Z",
+    "primary_image": "/Product/DF-120VTL.jpg"
+  },
+  {
+    "id": 146,
+    "product_id": "KT-245AR",
+    "product_name": "KT-245AR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/ Backspace key/ GT key/ Tax calculation/ Dual power",
+    "specifications": {
+      "model": "185x118x14",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-15T14:15:00Z",
+    "updated_at": "2025-08-15T14:15:00Z",
+    "primary_image": "/Product/KT-245AR.png"
+  },
+  {
+    "id": 147,
+    "product_id": "KT-246C",
+    "product_name": "KT-246C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/ Backspace key/ MU key/ Tax calculation/ Check&correct/  Dual power",
+    "specifications": {
+      "model": "170x104x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "MU key",
+        "Tax calculation",
+        "Check&correct",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:21:00Z",
+    "updated_at": "2025-08-16T00:21:00Z",
+    "primary_image": "/Product/KT-246C.jpg"
+  },
+  {
+    "id": 148,
+    "product_id": "KT-246CT",
+    "product_name": "KT-246CT",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/ Backspace key/ GT key/ Tax calculation/  Dual power",
+    "specifications": {
+      "model": "170x104x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:22:00Z",
+    "updated_at": "2025-08-16T00:22:00Z",
+    "primary_image": "/Product/KT-246CT.jpg"
+  },
+  {
+    "id": 149,
+    "product_id": "KT-255CR",
+    "product_name": "KT-255CR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/ Tax calculation/  Cost,sell,margin/ Dual power",
+    "specifications": {
+      "model": "185x118x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Tax calculation",
+        "Cost,sell,margin",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:58:00Z",
+    "updated_at": "2025-08-16T17:58:00Z",
+    "primary_image": "/Product/KT-255CR.png"
+  },
+  {
+    "id": 150,
+    "product_id": "KT-352C",
+    "product_name": "KT-352C",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/ GT key/ 112 steps check&correct/ Dual power / Metal top",
+    "specifications": {
+      "model": "190x140x30",
+      "power": "Solar + LR44",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "112 steps check&correct",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T17:56:00Z",
+    "updated_at": "2025-08-16T17:56:00Z",
+    "primary_image": "/Product/KT-352C.png"
+  },
+  {
+    "id": 151,
+    "product_id": "KT-352CT",
+    "product_name": "KT-352CT",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/ Square root/  Backspace key/ GT key/ Tax calculation/  Dual power / Metal top",
+    "specifications": {
+      "model": "190x140x30",
+      "power": "Solar + LR44",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T15:46:00Z",
+    "updated_at": "2025-08-16T15:46:00Z",
+    "primary_image": "/Product/KT-352CT.png"
+  },
+  {
+    "id": 152,
+    "product_id": "KT-352TL",
+    "product_name": "KT-352TL",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Percentage/ Tax function/ Cost,sell,margin/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ Dual power / Metal top",
+    "specifications": {
+      "model": "190x140x30",
+      "power": "Solar + LR44",
+      "functions": [
+        "2-line display",
+        "Percentage",
+        "Tax function",
+        "Cost,sell,margin",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:37:00Z",
+    "updated_at": "2025-08-16T12:37:00Z",
+    "primary_image": "/Product/KT-352TL.jpg"
+  },
+  {
+    "id": 153,
+    "product_id": "KT-355TR",
+    "product_name": "KT-355TR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Decimal place and rounding selector/ Percentage/  Backspace key/ GT key/ Tax calculation/ Cost,sell,margin/  Dual power",
+    "specifications": {
+      "model": "190x140x30",
+      "power": "Solar + LR44",
+      "functions": [
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Backspace key",
+        "GT key",
+        "Tax calculation",
+        "Cost,sell,margin",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T18:48:00Z",
+    "updated_at": "2025-08-18T18:48:00Z",
+    "primary_image": "/Product/KT-355TR.png"
+  },
+  {
+    "id": 154,
+    "product_id": "KT-363AR",
+    "product_name": "KT-363AR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Memory/ Percentage/ Square root/  Backspace key/ Dual power",
+    "specifications": {
+      "model": "190x130x30",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T16:39:00Z",
+    "updated_at": "2025-08-16T16:39:00Z",
+    "primary_image": "/Product/KT-363AR.png"
+  },
+  {
+    "id": 155,
+    "product_id": "KT-703T",
+    "product_name": "KT-703T",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Adjustable display/  Memory/ Percentage/ Backspace key/ GT/  Cost,sell,margin/ Dual power/ Metal top",
+    "specifications": {
+      "model": "175x120x30",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Adjustable display",
+        "Memory",
+        "Percentage",
+        "Backspace key",
+        "GT",
+        "Cost,sell,margin",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T14:20:00Z",
+    "updated_at": "2025-08-16T14:20:00Z",
+    "primary_image": "/Product/KT-703T.jpg"
+  },
+  {
+    "id": 156,
+    "product_id": "KT-703TB",
+    "product_name": "KT-703TB",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Adjustable display/ Memory/ Percentage/ Square root/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ CLEAR key/ Dual power/ Metal top",
+    "specifications": {
+      "model": "175x120x30",
+      "power": "Solar + LR1130",
+      "functions": [
+        "2-line display",
+        "Adjustable display",
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "CLEAR key",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T20:58:00Z",
+    "updated_at": "2025-08-17T20:58:00Z",
+    "primary_image": "/Product/KT-703TB.jpg"
+  },
+  {
+    "id": 157,
+    "product_id": "KT-703TL",
+    "product_name": "KT-703TL",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Adjustable display/  Percentage/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ CLEAR key/ Tax calculation/  Cost,sell,margin/ Dual power/   Metal top",
+    "specifications": {
+      "model": "175x120x30",
+      "power": "Solar + LR1130",
+      "functions": [
+        "2-line display",
+        "Adjustable display",
+        "Percentage",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "CLEAR key",
+        "Tax calculation",
+        "Cost,sell,margin",
+        "Dual power",
+        "Metal top"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T15:03:00Z",
+    "updated_at": "2025-08-16T15:03:00Z",
+    "primary_image": "/Product/KT-703TL.png"
+  },
+  {
+    "id": 158,
+    "product_id": "KT-704",
+    "product_name": "KT-704",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Adjustable display/ Memory/ Decimal place and rounding selector/ Percentage/ Square root/ Backspace key/ MU key/ Tax calculation/ Dual power",
+    "specifications": {
+      "model": "190x140x30",
+      "power": "Solar + LR44",
+      "functions": [
+        "Adjustable display",
+        "Memory",
+        "Decimal place and rounding selector",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "MU key",
+        "Tax calculation",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-19T02:47:00Z",
+    "updated_at": "2025-08-19T02:47:00Z",
+    "primary_image": "/Product/KT-704AR.png"
+  },
+  {
+    "id": 159,
+    "product_id": "KT-830",
+    "product_name": "KT-830",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Adjustable display/ Memory/  Percentage/ Square root/ Dual power",
+    "specifications": {
+      "model": "205x156x25",
+      "power": "Solar + LR1130",
+      "functions": [
+        "Adjustable display",
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T06:14:00Z",
+    "updated_at": "2025-08-18T06:14:00Z",
+    "primary_image": "/Product/KT-830AQ.png"
+  },
+  {
+    "id": 165,
+    "product_id": "KT-980AR",
+    "product_name": "KT-980AR",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "Computer type keyboard/ Memory/  Percentage/ Square root/ Backspace key/ MU key/ GT key/ EX key/ Tax calculation/ Dual power",
+    "specifications": {
+      "model": "220x165x40",
+      "power": "Solar + AA",
+      "functions": [
+        "Computer type keyboard",
+        "Memory",
+        "Percentage",
+        "Square root",
+        "Backspace key",
+        "MU key",
+        "GT key",
+        "EX key",
+        "Tax calculation",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T12:16:00Z",
+    "updated_at": "2025-08-16T12:16:00Z",
+    "primary_image": "/Product/KT-980AR.jpg"
+  },
+  {
+    "id": 166,
+    "product_id": "KT-980TL",
+    "product_name": "KT-980TL",
+    "type_id": 2,
+    "type_name": "Desktop Calculator",
+    "description": "",
+    "brief": "2-line display/ Computer type keyboard/  Percentage/ Review and correct up to 1000 entries/ Recall calculations stored/ Insert and Delete/ Tax calculation/ Currency conversion/ Cost,sell,margin/ Dual power",
+    "specifications": {
+      "model": "220x165x40",
+      "power": "Solar + AA",
+      "functions": [
+        "2-line display",
+        "Computer type keyboard",
+        "Percentage",
+        "Review and correct up to 1000 entries",
+        "Recall calculations stored",
+        "Insert and Delete",
+        "Tax calculation",
+        "Currency conversion",
+        "Cost,sell,margin",
+        "Dual power"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-17T01:43:00Z",
+    "updated_at": "2025-08-17T01:43:00Z",
+    "primary_image": "/Product/KT-980TL.jpg"
+  },
+  {
+    "id": 167,
+    "product_id": "KC-141AP (Clip)",
+    "product_name": "KC-141AP (Clip)",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Percentage/ Square root/ Magnetic clip",
+    "specifications": {
+      "model": "74x42x22",
+      "power": "LR1130",
+      "functions": [
+        "Percentage",
+        "Square root",
+        "Magnetic clip"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:37:00Z",
+    "updated_at": "2025-08-16T00:37:00Z",
+    "primary_image": "/Product/KC-141AP BLUE.png"
+  },
+  {
+    "id": 171,
+    "product_id": "KC-163AP (Guitar)",
+    "product_name": "KC-163AP (Guitar)",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Percentage/ Square root/ With keychain/ fun shape",
+    "specifications": {
+      "model": "177x68x10",
+      "power": "LR1130",
+      "functions": [
+        "Percentage",
+        "Square root",
+        "With keychain",
+        "fun shape"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-18T03:58:00Z",
+    "updated_at": "2025-08-18T03:58:00Z",
+    "primary_image": "/Product/KC-163AP.png"
+  },
+  {
+    "id": 172,
+    "product_id": "KC-164AP (Piano）",
+    "product_name": "KC-164AP (Piano）",
+    "type_id": 1,
+    "type_name": "Handy Calculator",
+    "description": "",
+    "brief": "Percentage/ Square root/ With keychain/ fun shape",
+    "specifications": {
+      "model": "136x55x10",
+      "power": "LR1130",
+      "functions": [
+        "Percentage",
+        "Square root",
+        "With keychain",
+        "fun shape"
+      ]
+    },
+    "sort_order": 50,
+    "status": "active",
+    "created_at": "2025-08-16T00:37:00Z",
+    "updated_at": "2025-08-16T00:37:00Z",
+    "primary_image": "/Product/KC-164AP.png"
   }
 ]

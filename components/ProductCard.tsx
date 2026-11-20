@@ -13,14 +13,14 @@ export default function ProductCard({ product }: ProductCardProps) {
       className="group bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100 flex flex-col h-full"
     >
       {/* Product Image */}
-      <div className="relative w-full h-64 bg-gray-100 overflow-hidden">
+      <div className="relative w-full h-64 bg-gray-100 overflow-hidden flex items-center justify-center p-4">
         {product.primary_image ? (
           <Image
             src={product.primary_image}
             alt={product.product_name}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-            className="object-cover group-hover:scale-110 transition-transform duration-500"
+            className="object-contain group-hover:scale-105 transition-transform duration-500"
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center text-gray-400">

@@ -62,14 +62,14 @@ export default function ProductDetailPage() {
           {/* Left: Product Image */}
           <div className="relative">
             <div className="sticky top-8">
-              <div className="relative w-full aspect-square bg-gray-100 rounded-lg overflow-hidden shadow-lg">
+              <div className="relative w-full aspect-square bg-gray-100 rounded-lg overflow-hidden shadow-lg flex items-center justify-center p-8">
                 {product.primary_image ? (
                   <Image
                     src={product.primary_image}
                     alt={product.product_name}
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover"
+                    className="object-contain"
                     priority
                   />
                 ) : (
@@ -102,13 +102,13 @@ export default function ProductDetailPage() {
             </div>
 
             {/* Description */}
-            <div className="mb-8">
-              <h2 className="text-2xl font-semibold text-gray-900 mb-4">Description</h2>
-              <div
-                className="prose prose-gray max-w-none text-gray-700 leading-relaxed"
-                dangerouslySetInnerHTML={{ __html: product.description }}
-              />
-            </div>
+            {/*<div className="mb-8">*/}
+            {/*  <h2 className="text-2xl font-semibold text-gray-900 mb-4">Description</h2>*/}
+            {/*  <div*/}
+            {/*    className="prose prose-gray max-w-none text-gray-700 leading-relaxed"*/}
+            {/*    dangerouslySetInnerHTML={{ __html: product.description }}*/}
+            {/*  />*/}
+            {/*</div>*/}
 
             {/* Specifications */}
             {product.specifications && (
@@ -174,14 +174,14 @@ export default function ProductDetailPage() {
                   className="group bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100"
                 >
                   {/* Product Image */}
-                  <div className="relative w-full h-48 bg-gray-100 overflow-hidden">
+                  <div className="relative w-full h-48 bg-gray-100 overflow-hidden flex items-center justify-center p-4">
                     {relatedProduct.primary_image ? (
                       <Image
                         src={relatedProduct.primary_image}
                         alt={relatedProduct.product_name}
                         fill
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-cover group-hover:scale-110 transition-transform duration-500"
+                        className="object-contain group-hover:scale-105 transition-transform duration-500"
                       />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center text-gray-400">
