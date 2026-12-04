@@ -86,7 +86,7 @@ function ProductsContent() {
       <PageBanner
         title="Our Products"
         subtitle="Discover our comprehensive range of calculators designed for every need - from everyday calculations to advanced scientific and business applications."
-        image="/Banner/product_page_banner.jpg"
+        image="/Banner/product_page_banner.webp"
       />
 
       {/* Part 2: Product Listing Section */}

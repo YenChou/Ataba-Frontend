@@ -35,7 +35,8 @@ const transformedData = sourceData.map((item, index) => {
     status: 'active',
     created_at: item.postdate.replace(' ', 'T') + 'Z',
     updated_at: item.postdate.replace(' ', 'T') + 'Z',
-    primary_image: `/Product/${item.pic}`
+    // Product images are stored as WebP (converted from the original PNG/JPG).
+    primary_image: `/Product/${item.pic.replace(/\.(png|jpe?g)$/i, '.webp')}`
   };
 
   // Handle content based on type

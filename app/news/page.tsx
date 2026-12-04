@@ -39,7 +39,7 @@ export default function NewsPage() {
       <PageBanner
         title="News & Updates"
         subtitle="Stay informed about our latest products, trade shows, and company announcements."
-        image="/Banner/news_banner.jpeg"
+        image="/Banner/news_banner.webp"
       />
 
       {/* Part 2: News List */}

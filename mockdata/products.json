@@ -15,7 +15,7 @@
     "status": "active",
     "created_at": "2025-08-17T05:19:00Z",
     "updated_at": "2025-08-17T05:19:00Z",
-    "primary_image": "/Product/DS-700.jpg"
+    "primary_image": "/Product/DS-700.webp"
   },
   {
     "id": 11,
@@ -33,7 +33,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:54:00Z",
     "updated_at": "2025-08-16T17:54:00Z",
-    "primary_image": "/Product/DS-701MS.png"
+    "primary_image": "/Product/DS-701MS.webp"
   },
   {
     "id": 12,
@@ -51,7 +51,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:53:00Z",
     "updated_at": "2025-08-16T17:53:00Z",
-    "primary_image": "/Product/ds-727.png"
+    "primary_image": "/Product/DS-727.webp"
   },
   {
     "id": 13,
@@ -69,7 +69,7 @@
     "status": "active",
     "created_at": "2025-08-18T13:57:00Z",
     "updated_at": "2025-08-18T13:57:00Z",
-    "primary_image": "/Product/DS-727EA.jpg"
+    "primary_image": "/Product/DS-727EA.webp"
   },
   {
     "id": 14,
@@ -87,7 +87,7 @@
     "status": "active",
     "created_at": "2025-08-19T00:05:00Z",
     "updated_at": "2025-08-19T00:05:00Z",
-    "primary_image": "/Product/DS-727SC.jpg"
+    "primary_image": "/Product/DS-727SC.webp"
   },
   {
     "id": 15,
@@ -105,7 +105,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:54:00Z",
     "updated_at": "2025-08-16T17:54:00Z",
-    "primary_image": "/Product/DS-736.png"
+    "primary_image": "/Product/DS-736.webp"
   },
   {
     "id": 16,
@@ -123,7 +123,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:57:00Z",
     "updated_at": "2025-08-16T17:57:00Z",
-    "primary_image": "/Product/DS-738CQ.png"
+    "primary_image": "/Product/DS-738CQ.webp"
   },
   {
     "id": 17,
@@ -141,7 +141,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:55:00Z",
     "updated_at": "2025-08-16T17:55:00Z",
-    "primary_image": "/Product/DS-742AQ.jpg"
+    "primary_image": "/Product/DS-742AQ.webp"
   },
   {
     "id": 18,
@@ -159,7 +159,7 @@
     "status": "active",
     "created_at": "2025-08-19T05:56:00Z",
     "updated_at": "2025-08-19T05:56:00Z",
-    "primary_image": "/Product/ds-742cq.png"
+    "primary_image": "/Product/ds-742cq.webp"
   },
   {
     "id": 19,
@@ -177,7 +177,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:53:00Z",
     "updated_at": "2025-08-16T17:53:00Z",
-    "primary_image": "/Product/ds-742dq.png"
+    "primary_image": "/Product/ds-742dq.webp"
   },
   {
     "id": 20,
@@ -195,7 +195,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:03:00Z",
     "updated_at": "2025-08-16T00:03:00Z",
-    "primary_image": "/Product/ds-742es.png"
+    "primary_image": "/Product/ds-742es.webp"
   },
   {
     "id": 21,
@@ -213,7 +213,7 @@
     "status": "active",
     "created_at": "2025-08-17T08:01:00Z",
     "updated_at": "2025-08-17T08:01:00Z",
-    "primary_image": "/Product/DS-742ET.jpg"
+    "primary_image": "/Product/DS-742ET.webp"
   },
   {
     "id": 22,
@@ -231,7 +231,7 @@
     "status": "active",
     "created_at": "2025-08-17T06:16:00Z",
     "updated_at": "2025-08-17T06:16:00Z",
-    "primary_image": "/Product/DS-742MQ.png"
+    "primary_image": "/Product/DS-742MQ.webp"
   },
   {
     "id": 23,
@@ -249,7 +249,7 @@
     "status": "active",
     "created_at": "2025-08-17T06:42:00Z",
     "updated_at": "2025-08-17T06:42:00Z",
-    "primary_image": "/Product/DS-744.jpg"
+    "primary_image": "/Product/DS-744.webp"
   },
   {
     "id": 24,
@@ -267,7 +267,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:57:00Z",
     "updated_at": "2025-08-16T17:57:00Z",
-    "primary_image": "/Product/ds-744gc.png"
+    "primary_image": "/Product/ds-744gc.webp"
   },
   {
     "id": 25,
@@ -285,7 +285,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:06:00Z",
     "updated_at": "2025-08-16T00:06:00Z",
-    "primary_image": "/Product/DS-748 BLACK.png"
+    "primary_image": "/Product/DS-748 BLACK.webp"
   },
   {
     "id": 26,
@@ -303,7 +303,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:54:00Z",
     "updated_at": "2025-08-16T17:54:00Z",
-    "primary_image": "/Product/DS-752A.png"
+    "primary_image": "/Product/DS-752A.webp"
   },
   {
     "id": 27,
@@ -321,7 +321,7 @@
     "status": "active",
     "created_at": "2025-08-18T10:37:00Z",
     "updated_at": "2025-08-18T10:37:00Z",
-    "primary_image": "/Product/ds-752b.png"
+    "primary_image": "/Product/ds-752b.webp"
   },
   {
     "id": 28,
@@ -339,7 +339,7 @@
     "status": "active",
     "created_at": "2025-08-17T03:03:00Z",
     "updated_at": "2025-08-17T03:03:00Z",
-    "primary_image": "/Product/DS-752C.jpg"
+    "primary_image": "/Product/DS-752C.webp"
   },
   {
     "id": 29,
@@ -357,7 +357,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:07:00Z",
     "updated_at": "2025-08-16T00:07:00Z",
-    "primary_image": "/Product/DS-754A.jpg"
+    "primary_image": "/Product/DS-754A.webp"
   },
   {
     "id": 30,
@@ -375,7 +375,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:55:00Z",
     "updated_at": "2025-08-16T17:55:00Z",
-    "primary_image": "/Product/DS-754C.png"
+    "primary_image": "/Product/DS-754C.webp"
   },
   {
     "id": 31,
@@ -393,7 +393,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:08:00Z",
     "updated_at": "2025-08-16T00:08:00Z",
-    "primary_image": "/Product/DS-754ES.jpg"
+    "primary_image": "/Product/DS-754ES.webp"
   },
   {
     "id": 32,
@@ -411,7 +411,7 @@
     "status": "active",
     "created_at": "2025-08-18T02:00:00Z",
     "updated_at": "2025-08-18T02:00:00Z",
-    "primary_image": "/Product/ds-754et.png"
+    "primary_image": "/Product/ds-754et.webp"
   },
   {
     "id": 33,
@@ -429,7 +429,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:54:00Z",
     "updated_at": "2025-08-16T17:54:00Z",
-    "primary_image": "/Product/DS-754MQ.png"
+    "primary_image": "/Product/DS-754MQ.webp"
   },
   {
     "id": 35,
@@ -447,7 +447,7 @@
     "status": "active",
     "created_at": "2025-08-18T22:08:00Z",
     "updated_at": "2025-08-18T22:08:00Z",
-    "primary_image": "/Product/DS-802.jpg"
+    "primary_image": "/Product/DS-802.webp"
   },
   {
     "id": 36,
@@ -465,7 +465,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:09:00Z",
     "updated_at": "2025-08-16T12:09:00Z",
-    "primary_image": "/Product/DS-802FS.jpg"
+    "primary_image": "/Product/DS-802FS.webp"
   },
   {
     "id": 37,
@@ -483,7 +483,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:09:00Z",
     "updated_at": "2025-08-16T12:09:00Z",
-    "primary_image": "/Product/DS-802S.jpg"
+    "primary_image": "/Product/DS-802S.webp"
   },
   {
     "id": 38,
@@ -501,7 +501,7 @@
     "status": "active",
     "created_at": "2025-08-17T15:26:00Z",
     "updated_at": "2025-08-17T15:26:00Z",
-    "primary_image": "/Product/DS-803MS BLACK.png"
+    "primary_image": "/Product/DS-803MS BLACK.webp"
   },
   {
     "id": 39,
@@ -519,7 +519,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:10:00Z",
     "updated_at": "2025-08-16T12:10:00Z",
-    "primary_image": "/Product/DS-804CQ BLUE.png"
+    "primary_image": "/Product/DS-804CQ BLUE.webp"
   },
   {
     "id": 40,
@@ -537,7 +537,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:10:00Z",
     "updated_at": "2025-08-16T12:10:00Z",
-    "primary_image": "/Product/DS-804MS.jpg"
+    "primary_image": "/Product/DS-804MS.webp"
   },
   {
     "id": 48,
@@ -555,7 +555,7 @@
     "status": "active",
     "created_at": "2025-08-16T21:56:00Z",
     "updated_at": "2025-08-16T21:56:00Z",
-    "primary_image": "/Product/DS-738AR.jpg"
+    "primary_image": "/Product/DS-738AR.webp"
   },
   {
     "id": 49,
@@ -573,7 +573,7 @@
     "status": "active",
     "created_at": "2025-08-18T16:48:00Z",
     "updated_at": "2025-08-18T16:48:00Z",
-    "primary_image": "/Product/DS-738ARII.jpg"
+    "primary_image": "/Product/DS-738ARII.webp"
   },
   {
     "id": 50,
@@ -591,7 +591,7 @@
     "status": "active",
     "created_at": "2025-08-16T21:23:00Z",
     "updated_at": "2025-08-16T21:23:00Z",
-    "primary_image": "/Product/DS-738ARIII.jpg"
+    "primary_image": "/Product/DS-738ARIII.webp"
   },
   {
     "id": 52,
@@ -619,7 +619,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:08:00Z",
     "updated_at": "2025-08-16T11:08:00Z",
-    "primary_image": "/Product/KC-101TB.jpg"
+    "primary_image": "/Product/KC-101TB.webp"
   },
   {
     "id": 53,
@@ -647,7 +647,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:08:00Z",
     "updated_at": "2025-08-16T11:08:00Z",
-    "primary_image": "/Product/KC-101TL.png"
+    "primary_image": "/Product/KC-101TL.webp"
   },
   {
     "id": 54,
@@ -670,7 +670,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:08:00Z",
     "updated_at": "2025-08-16T11:08:00Z",
-    "primary_image": "/Product/KC-108AP BLACK.png"
+    "primary_image": "/Product/KC-108AP BLACK.webp"
   },
   {
     "id": 55,
@@ -694,7 +694,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:08:00Z",
     "updated_at": "2025-08-16T11:08:00Z",
-    "primary_image": "/Product/KC-109AP.png"
+    "primary_image": "/Product/KC-109AP.webp"
   },
   {
     "id": 56,
@@ -719,7 +719,7 @@
     "status": "active",
     "created_at": "2025-08-15T14:12:00Z",
     "updated_at": "2025-08-15T14:12:00Z",
-    "primary_image": "/Product/KC-110AP.png"
+    "primary_image": "/Product/KC-110AP.webp"
   },
   {
     "id": 57,
@@ -743,7 +743,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:09:00Z",
     "updated_at": "2025-08-16T11:09:00Z",
-    "primary_image": "/Product/KC-111AP WHITE.png"
+    "primary_image": "/Product/KC-111AP WHITE.webp"
   },
   {
     "id": 58,
@@ -767,7 +767,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:09:00Z",
     "updated_at": "2025-08-16T11:09:00Z",
-    "primary_image": "/Product/KC-112AP BLUE.png"
+    "primary_image": "/Product/KC-112AP BLUE.webp"
   },
   {
     "id": 59,
@@ -791,7 +791,7 @@
     "status": "active",
     "created_at": "2025-08-18T16:20:00Z",
     "updated_at": "2025-08-18T16:20:00Z",
-    "primary_image": "/Product/KC-112AT WHITE.png"
+    "primary_image": "/Product/KC-112AT WHITE.webp"
   },
   {
     "id": 60,
@@ -818,7 +818,7 @@
     "status": "active",
     "created_at": "2025-08-17T16:51:00Z",
     "updated_at": "2025-08-17T16:51:00Z",
-    "primary_image": "/Product/KC-118C.png"
+    "primary_image": "/Product/KC-118C.webp"
   },
   {
     "id": 173,
@@ -844,7 +844,7 @@
     "status": "active",
     "created_at": "2025-08-17T16:51:00Z",
     "updated_at": "2025-08-17T16:51:00Z",
-    "primary_image": "/Product/KC-118AT.png"
+    "primary_image": "/Product/KC-118AT.webp"
   },
   {
     "id": 62,
@@ -870,7 +870,7 @@
     "status": "active",
     "created_at": "2025-08-15T14:12:00Z",
     "updated_at": "2025-08-15T14:12:00Z",
-    "primary_image": "/Product/KC-122AP.png"
+    "primary_image": "/Product/KC-122AP.webp"
   },
   {
     "id": 63,
@@ -894,7 +894,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:09:00Z",
     "updated_at": "2025-08-16T11:09:00Z",
-    "primary_image": "/Product/KC-123AP.png"
+    "primary_image": "/Product/KC-123AP.webp"
   },
   {
     "id": 65,
@@ -918,7 +918,7 @@
     "status": "active",
     "created_at": "2025-08-17T02:33:00Z",
     "updated_at": "2025-08-17T02:33:00Z",
-    "primary_image": "/Product/KC-127AP.png"
+    "primary_image": "/Product/KC-127AP.webp"
   },
   {
     "id": 66,
@@ -943,7 +943,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:10:00Z",
     "updated_at": "2025-08-16T11:10:00Z",
-    "primary_image": "/Product/KC-128BT.png"
+    "primary_image": "/Product/KC-128BT.webp"
   },
   {
     "id": 174,
@@ -969,7 +969,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:10:00Z",
     "updated_at": "2025-08-16T11:10:00Z",
-    "primary_image": "/Product/KC-128TR.png"
+    "primary_image": "/Product/KC-128TR.webp"
   },
   {
     "id": 67,
@@ -996,7 +996,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:10:00Z",
     "updated_at": "2025-08-16T11:10:00Z",
-    "primary_image": "/Product/KC-128TL.jpg"
+    "primary_image": "/Product/KC-128TL.webp"
   },
   {
     "id": 69,
@@ -1021,7 +1021,7 @@
     "status": "active",
     "created_at": "2025-08-17T14:42:00Z",
     "updated_at": "2025-08-17T14:42:00Z",
-    "primary_image": "/Product/KC-130AP.png"
+    "primary_image": "/Product/KC-130AP.webp"
   },
   {
     "id": 70,
@@ -1045,7 +1045,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:11:00Z",
     "updated_at": "2025-08-16T11:11:00Z",
-    "primary_image": "/Product/KC-135AP.png"
+    "primary_image": "/Product/KC-135AP.webp"
   },
   {
     "id": 71,
@@ -1071,7 +1071,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:11:00Z",
     "updated_at": "2025-08-16T11:11:00Z",
-    "primary_image": "/Product/KC-135C.jpg"
+    "primary_image": "/Product/KC-135C.webp"
   },
   {
     "id": 72,
@@ -1094,7 +1094,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:11:00Z",
     "updated_at": "2025-08-16T11:11:00Z",
-    "primary_image": "/Product/KC-136AP BLACK.png"
+    "primary_image": "/Product/KC-136AP BLACK.webp"
   },
   {
     "id": 73,
@@ -1118,7 +1118,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:12:00Z",
     "updated_at": "2025-08-16T11:12:00Z",
-    "primary_image": "/Product/KC-137AP.png"
+    "primary_image": "/Product/KC-137AP.webp"
   },
   {
     "id": 74,
@@ -1143,7 +1143,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:12:00Z",
     "updated_at": "2025-08-16T11:12:00Z",
-    "primary_image": "/Product/KC-138AP.png"
+    "primary_image": "/Product/KC-138AP.webp"
   },
   {
     "id": 75,
@@ -1166,7 +1166,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:12:00Z",
     "updated_at": "2025-08-16T11:12:00Z",
-    "primary_image": "/Product/KC-139AP.png"
+    "primary_image": "/Product/KC-139AP.webp"
   },
   {
     "id": 76,
@@ -1189,7 +1189,7 @@
     "status": "active",
     "created_at": "2025-08-18T13:15:00Z",
     "updated_at": "2025-08-18T13:15:00Z",
-    "primary_image": "/Product/KC-146AP BLUE.png"
+    "primary_image": "/Product/KC-146AP BLUE.webp"
   },
   {
     "id": 77,
@@ -1214,7 +1214,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:12:00Z",
     "updated_at": "2025-08-16T11:12:00Z",
-    "primary_image": "/Product/KC-150AP.png"
+    "primary_image": "/Product/KC-150AP.webp"
   },
   {
     "id": 80,
@@ -1238,7 +1238,7 @@
     "status": "active",
     "created_at": "2025-08-17T04:05:00Z",
     "updated_at": "2025-08-17T04:05:00Z",
-    "primary_image": "/Product/KC-160AP GREEN.png"
+    "primary_image": "/Product/KC-160AP GREEN.webp"
   },
   {
     "id": 81,
@@ -1262,7 +1262,7 @@
     "status": "active",
     "created_at": "2025-08-17T04:05:00Z",
     "updated_at": "2025-08-17T04:05:00Z",
-    "primary_image": "/Product/KC-161AP.png"
+    "primary_image": "/Product/KC-161AP.webp"
   },
   {
     "id": 82,
@@ -1286,7 +1286,7 @@
     "status": "active",
     "created_at": "2025-08-17T04:05:00Z",
     "updated_at": "2025-08-17T04:05:00Z",
-    "primary_image": "/Product/KC-162AQ.png"
+    "primary_image": "/Product/KC-162AQ.webp"
   },
   {
     "id": 86,
@@ -1311,7 +1311,7 @@
     "status": "active",
     "created_at": "2025-08-17T22:28:00Z",
     "updated_at": "2025-08-17T22:28:00Z",
-    "primary_image": "/Product/KC-187AP BLACK.png"
+    "primary_image": "/Product/KC-187AP BLACK.webp"
   },
   {
     "id": 89,
@@ -1336,7 +1336,7 @@
     "status": "active",
     "created_at": "2025-08-17T04:06:00Z",
     "updated_at": "2025-08-17T04:06:00Z",
-    "primary_image": "/Product/KC-190AP.png"
+    "primary_image": "/Product/KC-190AP.webp"
   },
   {
     "id": 90,
@@ -1360,7 +1360,7 @@
     "status": "active",
     "created_at": "2025-08-17T04:06:00Z",
     "updated_at": "2025-08-17T04:06:00Z",
-    "primary_image": "/Product/KC-225AP.png"
+    "primary_image": "/Product/KC-225AP.webp"
   },
   {
     "id": 91,
@@ -1384,7 +1384,7 @@
     "status": "active",
     "created_at": "2025-08-17T04:06:00Z",
     "updated_at": "2025-08-17T04:06:00Z",
-    "primary_image": "/Product/KC-226AP.png"
+    "primary_image": "/Product/KC-226AP.webp"
   },
   {
     "id": 93,
@@ -1408,7 +1408,7 @@
     "status": "active",
     "created_at": "2025-08-18T22:27:00Z",
     "updated_at": "2025-08-18T22:27:00Z",
-    "primary_image": "/Product/KC-228AP BLUE.png"
+    "primary_image": "/Product/KC-228AP BLUE.webp"
   },
   {
     "id": 94,
@@ -1432,7 +1432,7 @@
     "status": "active",
     "created_at": "2025-08-17T04:06:00Z",
     "updated_at": "2025-08-17T04:06:00Z",
-    "primary_image": "/Product/KC-278AP BLUE.png"
+    "primary_image": "/Product/KC-278AP BLUE.webp"
   },
   {
     "id": 95,
@@ -1456,7 +1456,7 @@
     "status": "active",
     "created_at": "2025-08-18T19:05:00Z",
     "updated_at": "2025-08-18T19:05:00Z",
-    "primary_image": "/Product/KC-279AP.png"
+    "primary_image": "/Product/KC-279AP.webp"
   },
   {
     "id": 97,
@@ -1485,7 +1485,7 @@
     "status": "active",
     "created_at": "2025-08-18T11:44:00Z",
     "updated_at": "2025-08-18T11:44:00Z",
-    "primary_image": "/Product/KT-120AR.png"
+    "primary_image": "/Product/KT-120AR.webp"
   },
   {
     "id": 100,
@@ -1511,7 +1511,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:15:00Z",
     "updated_at": "2025-08-16T11:15:00Z",
-    "primary_image": "/Product/KT-210TE.png"
+    "primary_image": "/Product/KT-210TE.webp"
   },
   {
     "id": 101,
@@ -1536,7 +1536,7 @@
     "status": "active",
     "created_at": "2025-08-19T06:43:00Z",
     "updated_at": "2025-08-19T06:43:00Z",
-    "primary_image": "/Product/KT-211.png"
+    "primary_image": "/Product/KT-211.webp"
   },
   {
     "id": 104,
@@ -1560,7 +1560,7 @@
     "status": "active",
     "created_at": "2025-08-19T06:50:00Z",
     "updated_at": "2025-08-19T06:50:00Z",
-    "primary_image": "/Product/KT-214AP MINT.png"
+    "primary_image": "/Product/KT-214AP MINT.webp"
   },
   {
     "id": 105,
@@ -1584,7 +1584,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:17:00Z",
     "updated_at": "2025-08-16T11:17:00Z",
-    "primary_image": "/Product/KT-215AP.png"
+    "primary_image": "/Product/KT-215AP.webp"
   },
   {
     "id": 106,
@@ -1608,7 +1608,7 @@
     "status": "active",
     "created_at": "2025-08-19T07:49:00Z",
     "updated_at": "2025-08-19T07:49:00Z",
-    "primary_image": "/Product/KT-216AP BLACK.png"
+    "primary_image": "/Product/KT-216AP BLACK.webp"
   },
   {
     "id": 109,
@@ -1632,7 +1632,7 @@
     "status": "active",
     "created_at": "2025-08-15T14:14:00Z",
     "updated_at": "2025-08-15T14:14:00Z",
-    "primary_image": "/Product/KT-218AP BLACK.png"
+    "primary_image": "/Product/KT-218AP BLACK.webp"
   },
   {
     "id": 112,
@@ -1658,7 +1658,7 @@
     "status": "active",
     "created_at": "2025-08-19T04:07:00Z",
     "updated_at": "2025-08-19T04:07:00Z",
-    "primary_image": "/Product/KT-230AP.png"
+    "primary_image": "/Product/KT-230AP.webp"
   },
   {
     "id": 113,
@@ -1682,7 +1682,7 @@
     "status": "active",
     "created_at": "2025-08-19T06:47:00Z",
     "updated_at": "2025-08-19T06:47:00Z",
-    "primary_image": "/Product/KT-235AP.png"
+    "primary_image": "/Product/KT-235AP.webp"
   },
   {
     "id": 114,
@@ -1709,7 +1709,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:18:00Z",
     "updated_at": "2025-08-16T11:18:00Z",
-    "primary_image": "/Product/KT-236BT.png"
+    "primary_image": "/Product/KT-236BT.webp"
   },
   {
     "id": 115,
@@ -1736,7 +1736,7 @@
     "status": "active",
     "created_at": "2025-08-19T06:59:00Z",
     "updated_at": "2025-08-19T06:59:00Z",
-    "primary_image": "/Product/KT-236C.jpg"
+    "primary_image": "/Product/KT-236C.webp"
   },
   {
     "id": 116,
@@ -1760,7 +1760,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:19:00Z",
     "updated_at": "2025-08-16T11:19:00Z",
-    "primary_image": "/Product/KT-250.png"
+    "primary_image": "/Product/KT-250.webp"
   },
   {
     "id": 119,
@@ -1787,7 +1787,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:19:00Z",
     "updated_at": "2025-08-16T11:19:00Z",
-    "primary_image": "/Product/KT-270C.png"
+    "primary_image": "/Product/KT-270C.webp"
   },
   {
     "id": 122,
@@ -1815,7 +1815,7 @@
     "status": "active",
     "created_at": "2025-08-19T05:12:00Z",
     "updated_at": "2025-08-19T05:12:00Z",
-    "primary_image": "/Product/KT-290.png"
+    "primary_image": "/Product/KT-290.webp"
   },
   {
     "id": 123,
@@ -1843,7 +1843,7 @@
     "status": "active",
     "created_at": "2025-08-16T11:20:00Z",
     "updated_at": "2025-08-16T11:20:00Z",
-    "primary_image": "/Product/KT-290C.jpg"
+    "primary_image": "/Product/KT-290C.webp"
   },
   {
     "id": 124,
@@ -1872,7 +1872,7 @@
     "status": "active",
     "created_at": "2025-08-18T22:53:00Z",
     "updated_at": "2025-08-18T22:53:00Z",
-    "primary_image": "/Product/KT-350C.png"
+    "primary_image": "/Product/KT-350C.webp"
   },
   {
     "id": 125,
@@ -1901,7 +1901,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:10:00Z",
     "updated_at": "2025-08-16T12:10:00Z",
-    "primary_image": "/Product/KT-350CT.png"
+    "primary_image": "/Product/KT-350CT.webp"
   },
   {
     "id": 126,
@@ -1930,7 +1930,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:10:00Z",
     "updated_at": "2025-08-16T12:10:00Z",
-    "primary_image": "/Product/KT-350TL.png"
+    "primary_image": "/Product/KT-350TL.webp"
   },
   {
     "id": 127,
@@ -1958,7 +1958,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:10:00Z",
     "updated_at": "2025-08-16T12:10:00Z",
-    "primary_image": "/Product/KT-351C.png"
+    "primary_image": "/Product/KT-351C.webp"
   },
   {
     "id": 128,
@@ -1986,7 +1986,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:58:00Z",
     "updated_at": "2025-08-16T17:58:00Z",
-    "primary_image": "/Product/KT-351BT.jpg"
+    "primary_image": "/Product/KT-351BT.webp"
   },
   {
     "id": 129,
@@ -2015,7 +2015,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:11:00Z",
     "updated_at": "2025-08-16T12:11:00Z",
-    "primary_image": "/Product/KT-351TL.png"
+    "primary_image": "/Product/KT-351TL.webp"
   },
   {
     "id": 130,
@@ -2042,7 +2042,7 @@
     "status": "active",
     "created_at": "2025-08-19T07:26:00Z",
     "updated_at": "2025-08-19T07:26:00Z",
-    "primary_image": "/Product/KT-354TR.png"
+    "primary_image": "/Product/KT-354TR.webp"
   },
   {
     "id": 131,
@@ -2070,7 +2070,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:58:00Z",
     "updated_at": "2025-08-16T17:58:00Z",
-    "primary_image": "/Product/KT-356TR.jpg"
+    "primary_image": "/Product/KT-356TR.webp"
   },
   {
     "id": 132,
@@ -2095,7 +2095,7 @@
     "status": "active",
     "created_at": "2025-08-19T03:43:00Z",
     "updated_at": "2025-08-19T03:43:00Z",
-    "primary_image": "/Product/KT-360BT.png"
+    "primary_image": "/Product/KT-360BT.webp"
   },
   {
     "id": 133,
@@ -2119,7 +2119,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:13:00Z",
     "updated_at": "2025-08-16T12:13:00Z",
-    "primary_image": "/Product/KT-430AP BLACK.png"
+    "primary_image": "/Product/KT-430AP BLACK.webp"
   },
   {
     "id": 134,
@@ -2143,7 +2143,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:13:00Z",
     "updated_at": "2025-08-16T12:13:00Z",
-    "primary_image": "/Product/KT-431AR.png"
+    "primary_image": "/Product/KT-431AR.webp"
   },
   {
     "id": 135,
@@ -2167,7 +2167,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:54:00Z",
     "updated_at": "2025-08-16T17:54:00Z",
-    "primary_image": "/Product/KT-431C.jpg"
+    "primary_image": "/Product/KT-431C.webp"
   },
   {
     "id": 136,
@@ -2191,7 +2191,7 @@
     "status": "active",
     "created_at": "2025-08-19T03:49:00Z",
     "updated_at": "2025-08-19T03:49:00Z",
-    "primary_image": "/Product/KT-432AQ.png"
+    "primary_image": "/Product/KT-432AQ.webp"
   },
   {
     "id": 140,
@@ -2215,7 +2215,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:13:00Z",
     "updated_at": "2025-08-16T12:13:00Z",
-    "primary_image": "/Product/KT-612AP.png"
+    "primary_image": "/Product/KT-612AP.webp"
   },
   {
     "id": 141,
@@ -2240,7 +2240,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:19:00Z",
     "updated_at": "2025-08-16T00:19:00Z",
-    "primary_image": "/Product/DD-812.png"
+    "primary_image": "/Product/DD-812.webp"
   },
   {
     "id": 142,
@@ -2268,7 +2268,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:59:00Z",
     "updated_at": "2025-08-16T17:59:00Z",
-    "primary_image": "/Product/DF-120C.png"
+    "primary_image": "/Product/DF-120C.webp"
   },
   {
     "id": 143,
@@ -2296,7 +2296,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:20:00Z",
     "updated_at": "2025-08-16T00:20:00Z",
-    "primary_image": "/Product/DF-120AQ.png"
+    "primary_image": "/Product/DF-120AQ.webp"
   },
   {
     "id": 144,
@@ -2323,7 +2323,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:20:00Z",
     "updated_at": "2025-08-16T00:20:00Z",
-    "primary_image": "/Product/DF-120VTB.jpg"
+    "primary_image": "/Product/DF-120VTB.webp"
   },
   {
     "id": 145,
@@ -2351,7 +2351,7 @@
     "status": "active",
     "created_at": "2025-08-19T06:40:00Z",
     "updated_at": "2025-08-19T06:40:00Z",
-    "primary_image": "/Product/DF-120VTL.jpg"
+    "primary_image": "/Product/DF-120VTL.webp"
   },
   {
     "id": 146,
@@ -2379,7 +2379,7 @@
     "status": "active",
     "created_at": "2025-08-15T14:15:00Z",
     "updated_at": "2025-08-15T14:15:00Z",
-    "primary_image": "/Product/KT-245AR.png"
+    "primary_image": "/Product/KT-245AR.webp"
   },
   {
     "id": 147,
@@ -2408,7 +2408,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:21:00Z",
     "updated_at": "2025-08-16T00:21:00Z",
-    "primary_image": "/Product/KT-246C.jpg"
+    "primary_image": "/Product/KT-246C.webp"
   },
   {
     "id": 148,
@@ -2436,7 +2436,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:22:00Z",
     "updated_at": "2025-08-16T00:22:00Z",
-    "primary_image": "/Product/KT-246CT.jpg"
+    "primary_image": "/Product/KT-246CT.webp"
   },
   {
     "id": 149,
@@ -2463,7 +2463,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:58:00Z",
     "updated_at": "2025-08-16T17:58:00Z",
-    "primary_image": "/Product/KT-255CR.png"
+    "primary_image": "/Product/KT-255CR.webp"
   },
   {
     "id": 150,
@@ -2492,7 +2492,7 @@
     "status": "active",
     "created_at": "2025-08-16T17:56:00Z",
     "updated_at": "2025-08-16T17:56:00Z",
-    "primary_image": "/Product/KT-352C.png"
+    "primary_image": "/Product/KT-352C.webp"
   },
   {
     "id": 151,
@@ -2521,7 +2521,7 @@
     "status": "active",
     "created_at": "2025-08-16T15:46:00Z",
     "updated_at": "2025-08-16T15:46:00Z",
-    "primary_image": "/Product/KT-352CT.png"
+    "primary_image": "/Product/KT-352CT.webp"
   },
   {
     "id": 152,
@@ -2550,7 +2550,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:37:00Z",
     "updated_at": "2025-08-16T12:37:00Z",
-    "primary_image": "/Product/KT-352TL.jpg"
+    "primary_image": "/Product/KT-352TL.webp"
   },
   {
     "id": 153,
@@ -2578,7 +2578,7 @@
     "status": "active",
     "created_at": "2025-08-18T18:48:00Z",
     "updated_at": "2025-08-18T18:48:00Z",
-    "primary_image": "/Product/KT-355TR.png"
+    "primary_image": "/Product/KT-355TR.webp"
   },
   {
     "id": 154,
@@ -2603,7 +2603,7 @@
     "status": "active",
     "created_at": "2025-08-16T16:39:00Z",
     "updated_at": "2025-08-16T16:39:00Z",
-    "primary_image": "/Product/KT-363AR.png"
+    "primary_image": "/Product/KT-363AR.webp"
   },
   {
     "id": 155,
@@ -2631,7 +2631,7 @@
     "status": "active",
     "created_at": "2025-08-16T14:20:00Z",
     "updated_at": "2025-08-16T14:20:00Z",
-    "primary_image": "/Product/KT-703T.jpg"
+    "primary_image": "/Product/KT-703T.webp"
   },
   {
     "id": 156,
@@ -2662,7 +2662,7 @@
     "status": "active",
     "created_at": "2025-08-17T20:58:00Z",
     "updated_at": "2025-08-17T20:58:00Z",
-    "primary_image": "/Product/KT-703TB.jpg"
+    "primary_image": "/Product/KT-703TB.webp"
   },
   {
     "id": 157,
@@ -2693,7 +2693,7 @@
     "status": "active",
     "created_at": "2025-08-16T15:03:00Z",
     "updated_at": "2025-08-16T15:03:00Z",
-    "primary_image": "/Product/KT-703TL.png"
+    "primary_image": "/Product/KT-703TL.webp"
   },
   {
     "id": 158,
@@ -2722,7 +2722,7 @@
     "status": "active",
     "created_at": "2025-08-19T02:47:00Z",
     "updated_at": "2025-08-19T02:47:00Z",
-    "primary_image": "/Product/KT-704AR.png"
+    "primary_image": "/Product/KT-704AR.webp"
   },
   {
     "id": 159,
@@ -2747,7 +2747,7 @@
     "status": "active",
     "created_at": "2025-08-18T06:14:00Z",
     "updated_at": "2025-08-18T06:14:00Z",
-    "primary_image": "/Product/KT-830AQ.png"
+    "primary_image": "/Product/KT-830AQ.webp"
   },
   {
     "id": 165,
@@ -2777,7 +2777,7 @@
     "status": "active",
     "created_at": "2025-08-16T12:16:00Z",
     "updated_at": "2025-08-16T12:16:00Z",
-    "primary_image": "/Product/KT-980AR.jpg"
+    "primary_image": "/Product/KT-980AR.webp"
   },
   {
     "id": 166,
@@ -2807,7 +2807,7 @@
     "status": "active",
     "created_at": "2025-08-17T01:43:00Z",
     "updated_at": "2025-08-17T01:43:00Z",
-    "primary_image": "/Product/KT-980TL.jpg"
+    "primary_image": "/Product/KT-980TL.webp"
   },
   {
     "id": 167,
@@ -2830,7 +2830,7 @@
     "status": "active",
     "created_at": "2025-08-16T00:37:00Z",
     "updated_at": "2025-08-16T00:37:00Z",
-    "primary_image": "/Product/KC-141AP BLUE.png"
+    "primary_image": "/Product/KC-141AP BLUE.webp"
   },
   {
     "id": 171,
@@ -2854,7 +2854,7 @@
     "status": "active",
     "created_at": "2025-08-18T03:58:00Z",
     "updated_at": "2025-08-18T03:58:00Z",
-    "primary_image": "/Product/KC-163AP.png"
+    "primary_image": "/Product/KC-163AP.webp"
   },
   {
     "id": 172,
@@ -2878,6 +2878,6 @@
     "status": "active",
     "created_at": "2025-08-16T00:37:00Z",
     "updated_at": "2025-08-16T00:37:00Z",
-    "primary_image": "/Product/KC-164AP.png"
+    "primary_image": "/Product/KC-164AP.webp"
   }
 ]

@@ -105,7 +105,7 @@ export default function ContactUs({ turnstileSiteKey }: { turnstileSiteKey?: str
       <PageBanner
         title="Contact Us"
         subtitle="We’re here to support your OEM/ODM calculator needs — feel free to reach out."
-        image="/Banner/contact_banner.jpeg"
+        image="/Banner/contact_banner.webp"
       />
 
       {/* Contact Form Section */}

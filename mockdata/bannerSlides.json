@@ -4,7 +4,7 @@
     "title": "30+ Years of Expertise",
     "subtitle": "",
     "description": "Trusted by global brands for consistent quality and reliable delivery.\n",
-    "image": "/Banner/home_banner_1.jpg",
+    "image": "/Banner/home_banner_1.webp",
     "bgPosition": "center"
   },
   {
@@ -12,7 +12,7 @@
     "title": "Quality You Can Count On",
     "subtitle": "",
     "description": "Precision-built with full in-house production for unmatched consistency.\n",
-    "image": "/Banner/home_banner_2.jpeg",
+    "image": "/Banner/home_banner_2.webp",
     "bgPosition": "center"
   },
   {
@@ -20,7 +20,7 @@
     "title": "Flexible OEM/ODM Services",
     "subtitle": "",
     "description": "Accepting low MOQ and custom designs — fast, tailored solutions to match your market.\n",
-    "image": "/Banner/home_banner_3.jpg",
+    "image": "/Banner/home_banner_3.webp",
     "bgPosition": "center"
   }
 ]
