@@ -20,16 +20,26 @@
   - [x] CTA Section - 共用組件
 - [x] 建立共用組件 CTASection.tsx
 - [x] 修正 Navigation 導航列點擊問題
+- [x] Contact Us 表單串接（2026-12-04 上線，Yichen 驗收通過）
+  - [x] 表單資料存進 Firestore（`contactSubmissions`），存成功才顯示送出成功
+  - [x] Microsoft 365 Graph 從 `noreply@atabahk.com` 寄通知信給 Yichen、確認信給填表人（SPF/DKIM/DMARC PASS）
+  - [x] Cloudflare Turnstile 防機器人
+  - [x] Cloud Run 改用專用服務帳號 `ataba-web`，密鑰放 Secret Manager（見 DEPLOYMENT.md）
+- [x] 修正產品頁：含 `/` 的產品編號 404、DS-727 圖片大小寫、換分類頁碼未重置
 
 ### 🔄 進行中
 
 ### 📝 待辦事項
+- [ ] 產品圖片（`public/Product/`，504MB）壓縮後放進 git
+- [ ] 自動部署：push 到 `main` 由 Cloud Build Trigger 部署（需先完成產品圖片）
+- [ ] 首頁精選產品圖壓縮（每張 3–5MB）
+- [ ] 2028-11-04 前更換 M365 Client Secret（已設 Google 日曆提醒）
+- 暫不需要：後台查詢頁 / Firestore 權限（Yichen 先用 Outlook 通知，需要查歷史時再提）
 - [ ] 實作 About Ataba 子頁面
   - [ ] Ataba Factory 頁面
   - [ ] OEM/ODM Service 頁面
 - [ ] 實作 Product 頁面 (包含 New Products, Handy Calculator, Desktop Calculator, Scientific Calculator 子頁面)
 - [ ] 實作 News 新聞頁面
-- [ ] 實作 Contact Us 聯絡我們頁面
 - [ ] 實作 RWD 響應式設計
 - [ ] 優化 SEO 和 meta 標籤
 - [ ] 測試各頁面功能和響應式設計
