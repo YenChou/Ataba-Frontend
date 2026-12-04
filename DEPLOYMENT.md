@@ -146,47 +146,22 @@ gcloud run domain-mappings create \
 
 根據 gcloud 指令的輸出，在你的 DNS 提供商新增對應的記錄。
 
-## 持續部署設定
+## 持續部署設定（自動部署）
 
-### 連接 GitHub Repository
+**push 到 `main` 就會自動部署。** 流程：
 
-1. 前往 [Cloud Build Triggers](https://console.cloud.google.com/cloud-build/triggers)
-2. 點擊「建立觸發條件」
-3. 連接你的 GitHub repository
-4. 設定觸發規則（例如：推送到 main 分支）
-5. 建置設定：使用 Dockerfile
-6. 選擇部署目標：Cloud Run
+1. GitHub Actions（`.github/workflows/deploy.yml`）執行 lint 與型別檢查。
+2. 透過 Workload Identity Federation 以 `github-deployer` 服務帳號登入 GCP。GitHub 上**不存放任何 GCP 金鑰**；只有本 repo（以 repository_id 鎖定）的 `refs/heads/main` 能換到憑證。
+3. 執行 `gcloud builds submit --config cloudbuild.yaml`：Cloud Build 以 `ataba-build` 服務帳號建置映像（標記 commit SHA 與 `latest`）、推送到 `gcr.io`，並部署到 Cloud Run。
+4. 部署後檢查 `/`、`/products`、`/contact` 是否回應 200。
 
-### cloudbuild.yaml 範例
+也可以在 GitHub → Actions → Deploy to Cloud Run → Run workflow 手動觸發（僅限 `main`）。GitHub Actions 無法使用時，可用 `PROJECT_ID=<PROJECT_ID> ./scripts/deploy-cloud-run.sh` 執行同一份 `cloudbuild.yaml`。
 
-```yaml
-steps:
-  # Build the container image
-  - name: 'gcr.io/cloud-builders/docker'
-    args: ['build', '-t', 'gcr.io/$PROJECT_ID/ataba-frontend', '.']
-
-  # Push the container image to Container Registry
-  - name: 'gcr.io/cloud-builders/docker'
-    args: ['push', 'gcr.io/$PROJECT_ID/ataba-frontend']
-
-  # Deploy container image to Cloud Run
-  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
-    entrypoint: gcloud
-    args:
-      - 'run'
-      - 'deploy'
-      - 'ataba-frontend'
-      - '--image'
-      - 'gcr.io/$PROJECT_ID/ataba-frontend'
-      - '--region'
-      - 'asia-east1'
-      - '--platform'
-      - 'managed'
-      - '--allow-unauthenticated'
-
-images:
-  - 'gcr.io/$PROJECT_ID/ataba-frontend'
-```
+| 服務帳號 | 用途 | 權限 |
+|---|---|---|
+| `github-deployer` | GitHub Actions 送出 build | `cloudbuild.builds.editor`、`logging.viewer`、`serviceUsageConsumer`、Cloud Build 原始碼 bucket 寫入、以 `ataba-build` 身分執行 |
+| `ataba-build` | Cloud Build 建置與部署 | `run.developer`、`logging.logWriter`、`gcr.io` 寫入、原始碼 bucket 讀取、以 `ataba-web` 身分部署 |
+| `ataba-web` | 網站執行身分 | Firestore 讀寫、兩個 Secret 的讀取 |
 
 ## 執行環境設定（Contact 表單）
 

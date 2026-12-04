@@ -1,0 +1,46 @@
+# Build the container and deploy it to Cloud Run.
+# Used by both the GitHub Actions workflow (.github/workflows/deploy.yml)
+# and the manual script (scripts/deploy-cloud-run.sh):
+#
+#   gcloud builds submit --config cloudbuild.yaml --substitutions _GIT_SHA=<short sha>
+#
+# Only the image changes on deploy; env vars, secrets, memory etc. stay as
+# configured on the Cloud Run service (see DEPLOYMENT.md).
+
+substitutions:
+  _GIT_SHA: manual
+  _SERVICE: ataba-frontend
+  _REGION: asia-east1
+
+steps:
+  - id: build
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - gcr.io/$PROJECT_ID/${_SERVICE}:${_GIT_SHA}
+      - -t
+      - gcr.io/$PROJECT_ID/${_SERVICE}:latest
+      - .
+
+  - id: push
+    name: gcr.io/cloud-builders/docker
+    args: [push, --all-tags, gcr.io/$PROJECT_ID/${_SERVICE}]
+
+  - id: deploy
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: gcloud
+    args:
+      - run
+      - deploy
+      - ${_SERVICE}
+      - --image=gcr.io/$PROJECT_ID/${_SERVICE}:${_GIT_SHA}
+      - --region=${_REGION}
+      - --service-account=ataba-web@$PROJECT_ID.iam.gserviceaccount.com
+      - --update-labels=git-sha=${_GIT_SHA}
+      - --quiet
+
+serviceAccount: projects/$PROJECT_ID/serviceAccounts/ataba-build@$PROJECT_ID.iam.gserviceaccount.com
+options:
+  logging: CLOUD_LOGGING_ONLY
+timeout: 1200s

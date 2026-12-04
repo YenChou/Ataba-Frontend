@@ -56,38 +56,16 @@ echo "  Image: $IMAGE_TAG ($(git log -1 --format=%s))"
 echo "  Runtime SA: $RUNTIME_SA"
 echo ""
 
-# Set the project
-echo -e "${GREEN}[1/5] Setting GCP project...${NC}"
-gcloud config set project "$PROJECT_ID"
+# Normally deploys happen automatically on push to main (.github/workflows/deploy.yml).
+# This script runs the same cloudbuild.yaml by hand, e.g. if GitHub Actions is unavailable.
+echo -e "${GREEN}[1/2] Building and deploying via Cloud Build...${NC}"
+gcloud builds submit \
+  --project "$PROJECT_ID" \
+  --config cloudbuild.yaml \
+  --substitutions "_GIT_SHA=${GIT_SHA}"
 
-# Enable required APIs
-echo -e "${GREEN}[2/5] Enabling required APIs...${NC}"
-gcloud services enable cloudbuild.googleapis.com
-gcloud services enable run.googleapis.com
-gcloud services enable containerregistry.googleapis.com
-
-# Build the container image
-echo -e "${GREEN}[3/5] Building container image...${NC}"
-gcloud builds submit --tag "$IMAGE_TAG"
-
-# Deploy to Cloud Run
-echo -e "${GREEN}[4/5] Deploying to Cloud Run...${NC}"
-gcloud run deploy "$SERVICE_NAME" \
-  --image "$IMAGE_TAG" \
-  --service-account "$RUNTIME_SA" \
-  --labels "git-sha=${GIT_SHA}" \
-  --platform managed \
-  --region "$REGION" \
-  --allow-unauthenticated \
-  --port 8080 \
-  --memory 512Mi \
-  --cpu 1 \
-  --min-instances 0 \
-  --max-instances 10
-
-# Get the service URL
-echo -e "${GREEN}[5/5] Getting service URL...${NC}"
-SERVICE_URL=$(gcloud run services describe "$SERVICE_NAME" --platform managed --region "$REGION" --format 'value(status.url)')
+echo -e "${GREEN}[2/2] Getting service URL...${NC}"
+SERVICE_URL=$(gcloud run services describe "$SERVICE_NAME" --project "$PROJECT_ID" --region "$REGION" --format 'value(status.url)')
 
 echo ""
 echo -e "${GREEN}=====================================${NC}"

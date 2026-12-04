@@ -1,0 +1,61 @@
+name: Deploy to Cloud Run
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Never run two deploys at once; a newer push waits for the running one.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write # for Workload Identity Federation (no stored GCP keys)
+
+env:
+  PROJECT_ID: teak-sunup-476715-n9
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Lint and type-check
+        run: |
+          npm ci
+          npm run lint
+          npx tsc --noEmit
+
+      # Only refs/heads/main of this repository can obtain these credentials
+      # (enforced by the provider's attribute condition in GCP).
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/280492195789/locations/global/workloadIdentityPools/github/providers/ataba-frontend
+          service_account: github-deployer@teak-sunup-476715-n9.iam.gserviceaccount.com
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Build and deploy
+        run: |
+          gcloud builds submit \
+            --project "$PROJECT_ID" \
+            --config cloudbuild.yaml \
+            --substitutions "_GIT_SHA=${GITHUB_SHA::7}"
+
+      - name: Smoke test
+        run: |
+          sleep 10
+          for path in / /products /contact; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://atabahk.com$path")
+            echo "$path -> $code"
+            [ "$code" = "200" ] || exit 1
+          done
