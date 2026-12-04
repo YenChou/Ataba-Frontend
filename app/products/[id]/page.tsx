@@ -1,6 +1,6 @@
 'use client'
 
-import { useParams } from 'next/navigation'
+import { notFound, useParams } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
 import productsData from '@/mockdata/products.json'
@@ -25,20 +25,9 @@ export default function ProductDetailPage() {
   // Find the product by product_id
   const product = productsList.find((p) => p.product_id === productId)
 
-  // If product not found, show 404
+  // Unknown product: show the site-wide 404 page (app/not-found.tsx)
   if (!product) {
-    return (
-      <div className="container mx-auto px-4 py-20 text-center">
-        <h1 className="text-4xl font-bold text-gray-900 mb-4">Product Not Found</h1>
-        <p className="text-gray-600 mb-8">The product you are looking for does not exist.</p>
-        <Link
-          href="/products"
-          className="inline-block bg-[#a42c30] text-white px-6 py-3 rounded-lg hover:bg-[#8a2528] transition-colors"
-        >
-          Back to Products
-        </Link>
-      </div>
-    )
+    notFound()
   }
 
   // Get related products (same type, excluding current product)
