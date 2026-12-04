@@ -45,3 +45,6 @@ next-env.d.ts
 
 # docs
 docs
+
+# google-github-actions/auth credential config (never upload/commit)
+gha-creds-*.json

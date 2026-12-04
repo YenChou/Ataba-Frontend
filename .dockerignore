@@ -34,3 +34,6 @@ coverage
 
 # Misc
 *.log
+# CI-only files
+.github
+gha-creds-*.json
