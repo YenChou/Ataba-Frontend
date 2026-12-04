@@ -26,13 +26,12 @@
   - [x] Cloudflare Turnstile 防機器人
   - [x] Cloud Run 改用專用服務帳號 `ataba-web`，密鑰放 Secret Manager（見 DEPLOYMENT.md）
 - [x] 修正產品頁：含 `/` 的產品編號 404、DS-727 圖片大小寫、換分類頁碼未重置
+- [x] 圖片改為 WebP（產品、首頁精選、Banner、About：523MB → 8.4MB），產品圖放進 git；原圖備份在 repo 外 `~/Project/ataba-image-originals/`
+- [x] 自動部署：push 到 `main` 由 GitHub Actions + Cloud Build 部署到 Cloud Run（見 DEPLOYMENT.md）
 
 ### 🔄 進行中
 
 ### 📝 待辦事項
-- [ ] 產品圖片（`public/Product/`，504MB）壓縮後放進 git
-- [ ] 自動部署：push 到 `main` 由 Cloud Build Trigger 部署（需先完成產品圖片）
-- [ ] 首頁精選產品圖壓縮（每張 3–5MB）
 - [ ] 2028-11-04 前更換 M365 Client Secret（已設 Google 日曆提醒）
 - 暫不需要：後台查詢頁 / Firestore 權限（Yichen 先用 Outlook 通知，需要查歷史時再提）
 - [ ] 實作 About Ataba 子頁面

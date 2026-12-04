@@ -3,6 +3,9 @@ name: Deploy to Cloud Run
 on:
   push:
     branches: [main]
+    paths-ignore: # documentation-only changes don't need a deploy
+      - '**.md'
+      - 'docs/**'
   workflow_dispatch:
 
 # Never run two deploys at once; a newer push waits for the running one.
