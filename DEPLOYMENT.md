@@ -212,6 +212,16 @@ images:
 read -rs V && printf %s "$V" | gcloud secrets versions add <secret-name> --project <PROJECT_ID> --data-file=- && unset V
 ```
 
+### M365 Client Secret 到期與更換
+
+- 目前的 Client Secret 建立於 2026-12-04，以 24 個月計算，**2028-12-04 到期**（實際到期日以 Entra → 應用程式註冊 → ATABA Website Mailer → 憑證及祕密 為準）。**請在 2028-11-04 前更換**，到期後網站會無法寄信（表單仍會存資料，寄信狀態記為 `failed`）。
+- 更換步驟：
+  1. 請 M365 管理員在 Entra 為 ATABA Website Mailer 新增一組用戶端密碼（舊的先不要刪）。
+  2. 用上面的指令把新密碼存成 `m365-client-secret` 的新版本（Cloud Run 讀取 `latest`）。
+  3. 讓 Cloud Run 重新讀取：`gcloud run services update ataba-frontend --region asia-east1 --project <PROJECT_ID> --update-labels secret-rotated=$(date +%Y%m%d)`。
+  4. 在網站送一筆測試，確認通知信與確認信都寄出後，再請管理員刪除舊密碼，並停用 Secret 的舊版本。
+- 寄信權限由 Exchange 的 Application RBAC 限制，只能以 `noreply@atabahk.com` 寄信。
+
 部署腳本只部署已 commit 的程式碼，映像檔以 commit SHA 標記，Cloud Run 版本會帶 `git-sha` label。
 
 ## 監控與日誌
